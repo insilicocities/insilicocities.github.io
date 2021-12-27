@@ -1,8 +1,8 @@
 baseURL: https://hugo-apero-docs.netlify.app/
 languageCode: en
 theme: hugo-apero
-title: Hugo Apéro
-author: Alison Hill
+title: Data And Crowd
+author: Hyesop Shin
 copyright: ''
 googleAnalytics: ''
 disqusShortname: ''
@@ -48,24 +48,24 @@ params:
   social:
     - icon: github
       icon_pack: fab
-      url: https://github.com/hugo-apero/
+      url: https://github.com/dataandcrowd/
     - icon: twitter
       icon_pack: fab
-      url: https://twitter.com/apreshill
-    - icon: discord
-      icon_pack: fab
-      url: https://discord.gg/QbGXCFTMNb
-    - icon: youtube
-      icon_pack: fab
-      url: https://youtube.com/playlist?list=PLzxicn7kBeay3kTPuTQ9lSi7I5jfWmEwc
-    - icon: lemon
-      icon_pack: far
-      url: https://hugo-apero.netlify.app/
+      url: https://twitter.com/hyesop
+#    - icon: discord
+#      icon_pack: fab
+#      url: https://discord.gg/QbGXCFTMNb
+#    - icon: youtube
+#      icon_pack: fab
+#      url: https://youtube.com/playlist?list=PLzxicn7kBeay3kTPuTQ9lSi7I5jfWmEwc
+#    - icon: lemon
+#      icon_pack: far
+#      url: https://hugo-apero.netlify.app/
   socialInFooter: yes
   socialInHeader: no
   textFontFamily: sans-serif
-  theme: peach
-  twitter: apreshill
+  theme: water
+  twitter: hyesop
   utterances:
     issue_term: pathname
     label: 'comments :crystal_ball:'
