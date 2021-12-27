@@ -1,4 +1,4 @@
-baseURL: https://hugo-apero-docs.netlify.app/
+baseURL: https://dataandcrowd.netlify.app/
 languageCode: en
 theme: hugo-apero
 title: Data And Crowd
@@ -16,6 +16,7 @@ ignoreFiles:
   - _cache$
   - \.knit\.md$
   - \.utf8\.md$
+  - _DS.Store
 enableEmoji: yes
 markup:
   defaultMarkdownHandler: goldmark
@@ -34,9 +35,9 @@ params:
   customheadingFontFamily: Fraunces
   customtextFontFamily: Commissioner
   description: A modern, beautiful, and easily configurable blog theme for Hugo.
-  favicon: /img/favicon.ico
+  favicon: /img/lightning.jpg
   headingFontFamily: sans-serif
-  logo: /img/lemon.png
+  logo: /img/lightning.jpg
   mainSections:
     - blog
     - project
@@ -82,14 +83,14 @@ menu:
       title: License
       url: /license/
       weight: 1
-    - name: Contact
-      title: Contact form
-      url: /contact/
-      weight: 2
-    - name: Contributors
-      title: Contributors
-      url: /contributors/
-      weight: 3
+#    - name: Contact
+#      title: Contact form
+#      url: /contact/
+#      weight: 2
+#    - name: Contributors
+#      title: Contributors
+#      url: /contributors/
+#      weight: 3
   header:
     - name: About
       title: About Apéro
@@ -103,18 +104,18 @@ menu:
       title: learn more about using the Hugo Apéro theme
       url: /learn/
       weight: 3
-    - name: Projects
-      title: Project Portfolio
-      url: /project/
-      weight: 4
+#    - name: Projects
+#      title: Project Portfolio
+#      url: /project/
+#      weight: 4
     - name: Talks
       title: Talks
       url: /talk/
       weight: 5
-    - name: Elements
-      title: Element Page
-      url: /elements/
-      weight: 6
+#    - name: Elements
+#      title: Element Page
+#      url: /elements/
+#      weight: 6
 privacy:
   disqus:
     disable: no
