@@ -37,7 +37,7 @@ params:
   description: A modern, beautiful, and easily configurable blog theme for Hugo.
   favicon: /img/lightning.jpg
   headingFontFamily: sans-serif
-  logo: /img/lightning.jpg
+  logo: /img/lightning.png
   mainSections:
     - blog
     - project
