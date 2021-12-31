@@ -2,18 +2,15 @@
 action_label: Read More &rarr;
 action_link: /about
 action_type: text
-description: Welcome to the documentation site for the Hugo Apéro (*a-pay-ROH*) theme!
-  Inside, you'll find how to get started building a new site with this theme. You'll
-  learn a bit about Hugo, and a lot about what makes this theme unique and, we hope,
-  fun to get to know. Bon apéro!
+description: My name is Hyesop. People who aren't Korean find my name quite difficult to pronounce; besides I don't have an English name! So here is how you can call me Hey, Sop!
 image_left: false
 images:
-- img/voir.jpg
+- img/bath.jpg
 show_action_link: true
 show_social_links: true
-subtitle: A Hugo theme you'll want to hang out with
+subtitle: POSTDOCTORAL RESEARCH ASSOCIATE AT THE UNIVERSITY OF GLASGOW
 text_align_left: true
-title: Hugo Apéro
+title: Hyesop Shin
 ---
 
 ** index doesn't contain a body, just front matter above.

@@ -1,18 +1,18 @@
 ---
 ## Configure page content in wide column
-title: "Why apéro?" # leave blank to exclude
+title: Who am I
 number_featured: 1 # pulling from mainSections in config.toml
 number_categories: 3 # set to zero to exclude
 use_featured: false
 show_intro: true
 intro: |
-  Apéro is a unique kind of casual get-together in French culture, when you gather with friends and get to know each other better over some apéritifs, snacks, and anything in between. A good apéro is one where you'd happily spend a few hours just hanging out.
+  I am a quantitative geographer interested in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM), and open-source research. 
   
-  I hope this theme helps you create your own virtual apéro. A place where you and your site's visitors enjoy spending time, and one that helps folks get to know you better. 
-show_outro: true
-outro: |
-  <i class="fas fa-glass-cheers pr2"></i>Sincere thanks to [Maëlle Salmon](https://masalmon.eu/) for her help naming this Hugo theme!
+  I completed my Ph.D at the University of Cambridge where his project looked at how air pollution and urbanisation can affect pedestrian’s exposure and the health consequences followed by the cumulative exposure using ABM. 
+  
+  My current research focuses on the idea of ‘Crowdsourcing’ in the geographical context and how to develop a crowdsourcing platform. His current project unravels the benefits of using crowdsourcing to help improve our understanding of positional services for under-represented groups e.g. gender, age, ethnicity.
 ---
+
 
 ** index doesn't contain a body, just front matter above.
 See about/list.html in the layouts folder **

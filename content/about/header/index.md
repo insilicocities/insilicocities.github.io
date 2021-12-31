@@ -3,10 +3,9 @@
 text_align_right: false
 show_title_as_headline: false
 headline: |
-  Hi, my name is Hugo Apéro. Nice to meet you. 
+  Hello there! Thank you for visiting my website.  
 ---
 
 <!-- this is a subheadline -->
-I'm a Hugo theme you'll want to hang out with. :fr: 
+My name is Hyesop :kr:. **I am a [Research Associate](https://www.gla.ac.uk/schools/ges/staff/hyesopshin/) in the Department of Geography and Earth Sciences at Glasgow University**. 
 
-The page you are reading is based on a markdown file- look in `content/about/` to edit. There, look inside the `header`, `main`, and `sidebar` folders to get started building your own "about" page.
