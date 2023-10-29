@@ -1,0 +1,32 @@
+---
+toc: true
+freeze: true
+---
+
+## Software Citations
+
+On this page I collect citations to software I maintain or am an author of. Software citations are particularly poorly captured by things like Google Scholar, both because software exists outside of standard citation formats and because software citations are often poorly formatted in publications. For that reason, I find it useful to keep my own list of projects which have cited my work.
+
+If you cited any of my packages in a publication, please let me know -- either on [Mastodon](https://fosstodon.org/@MikeMahoney218) or via email at [mike.mahoney.218+site@gmail.com](mailto:mike.mahoney.218+site@gmail.com) . I can't guarantee I'll add them to this list, [for secret reasons](https://www.jasongurley.com/quote-wall-white/), but it always makes me happy to see.
+
+## How to cite software
+
+The rOpenSci blog has [a fantastic post on how to cite R and R packages](https://ropensci.org/blog/2021/11/16/how-to-cite-r-and-r-packages/), which I quickly summarize below. I highly recommend their post, however, even if you aren't an R user; most of the topic generalizes to other software pretty easily.
+
+A software citation serves two functions for your readers:
+
++ Tells them _what you did_; for instance, if I see someone cite the `sf` package, I suddenly know more about the details of their spatial calculations than I can probably get from the text alone.
++ Tells them _how you did it_; package version information and source information helps others to replicate your work, and also can help readers assess an analysis. If you use `sf` >= 1.0.0, for instance, I know that you probably didn't run into issues doing distance calculations with geographic coordinates, so I don't need to consider that when I'm reading your results.
+
+Software citations also help the developers of your packages justify developing packages further; if you're a user of scientific software and want there to still _be_ scientific software in the future, you should cite your software. It also makes me, personally, feel great to see people benefiting from my work, and to see them credit me for any help my software gave them! 
+
+As such, you should cite any package that was relevant to the study you performed. If uninstalling the package (or deleting the relevant function calls) would change your results or make your code not run, you should cite it.
+
+If you _are_ an R user, you can get the citations for both R and your packages using the `citation()` function:
+
+```{r}
+citation()
+
+citation("rsample")
+```
+
