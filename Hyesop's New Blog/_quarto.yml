@@ -2,36 +2,36 @@ project:
   type: website
   resources:
     - keybase.txt
-    - resume.pdf
-    - cv.pdf
+    # - resume.pdf
+    # - cv.pdf
 
 website:
-  title: "Mike Mahoney"
-  site-url: https://mm218.dev
-  description: "Technology and the Environment"
+  title: "Hyesop Shin"
+  site-url: https://hyesop.rbind.io
+  description: "Geospatial Agent-based modelling and the Environment"
   open-graph:
-    locale: en_US
+    locale: en_GB
   twitter-card:
-    creator: "@MikeMahoney218"
+    creator: "@hyesop"
   comments:
     utterances:
-      repo: mikemahoney218/mm218.dev
+      repo: dataandcrowd
   navbar:
     right:
       - text: "Home"
         href: index.html
+      - text: "News"
+        href: news.html
       - text: "Publications"
-        href: papers
+        href: publications.html
       # - text: "Presentations"
       #   href: presentations
-      - text: "News"
-        href: software_citations.html
       - text: "Blog"
         href: blog.html
       # - icon: rss
       #   href: blog.xml
   page-footer:
-    left: "© Copyright 2023 Mike Mahoney. Except where otherwise noted, all text and images licensed CC-BY-NC 4.0."
+    left: "© Copyright 2023 Hyesop. Except where otherwise noted, all text and images licensed CC-BY-NC 4.0. Inspired by Mike Mahoney's Quarto Webiste"
 format:
   html:
     theme: [sandstone, _variables.scss]
