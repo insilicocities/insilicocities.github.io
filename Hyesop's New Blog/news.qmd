@@ -3,6 +3,9 @@ toc: true
 freeze: true
 ---
 
-## Software Citations
+## Updates 2023
+* Oct 16th: Accepted an offer to become a lecturer in GIScience at the School of Environment, University of Auckland
+* Sep 12th-15th: Presented at the Disruptive Movement Analysis (DMA) workshop at the GIScience conference (Leeds UK). The talk was entitled *Assessing the Accuracy of Pathfinding Algorithms for Scottish Children’s Home-to-School Commutes: A Comparison with GPS Trajectories*
+* Sep 4th-8th: Presented at the Social Simulation Conference 2023 (Glasgow, UK) *Glasgow Low Emission Zone: Simulating the Change in Traffic Flow and the Following Health Outcome*
 
-On this page I collect citations to software I maintain or am an author of. Software citations are particularly poorly captured by things like Google Scholar, both because software exists outside of standard citation formats and because software citations are often poorly formatted in publications. For that reason, I find it useful to keep my own list of projects which have cited my work.
+

@@ -24,8 +24,8 @@ website:
         href: news.html
       - text: "Publications"
         href: publications.html
-      # - text: "Presentations"
-      #   href: presentations
+      - text: "Models"
+        href: models.html
       - text: "Blog"
         href: blog.html
       # - icon: rss

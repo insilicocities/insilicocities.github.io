@@ -18,8 +18,6 @@
   from = "/twitter"
   to = "https://www.twitter.com/hyesop"
 
-[[redirects]]
-  from = "/cv"
-  to = "/cv.pdf"
+
 
 
