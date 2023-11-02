@@ -1,0 +1,38 @@
+project:
+  type: website
+  resources:
+    - keybase.txt
+    # - resume.pdf
+    # - cv.pdf
+
+website:
+  title: "Hyesop Shin"
+  site-url: https://dataandcrowd.rbind.io
+  description: "Geospatial Agent-based modelling and the Environment"
+  open-graph:
+    locale: en_GB
+  twitter-card:
+    creator: "@hyesop"
+  comments:
+    utterances:
+      repo: dataandcrowd
+  navbar:
+    right:
+      - text: "Home"
+        href: index.html
+      - text: "News"
+        href: news.html
+      - text: "Publications"
+        href: publications.html
+      - text: "Models"
+        href: models.html
+      - text: "Blog"
+        href: blog.html
+      # - icon: rss
+      #   href: blog.xml
+  page-footer:
+    left: "© Copyright 2023 Hyesop. Except where otherwise noted, all text and images licensed CC-BY-NC 4.0. Inspired by Mike Mahoney's Quarto Webiste"
+format:
+  html:
+    theme: [sandstone, _variables.scss]
+    css: styles.css
