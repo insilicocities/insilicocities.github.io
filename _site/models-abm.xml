@@ -9,20 +9,21 @@
 <link>https://dataandcrowd.rbind.io/models.html#category=ABM</link>
 <atom:link href="https://dataandcrowd.rbind.io/models-abm.xml" rel="self" type="application/rss+xml"/>
 <description>Geospatial Agent-based modelling and the Environment</description>
-<generator>quarto-1.3.450</generator>
-<lastBuildDate>Tue, 02 Jul 2019 23:00:00 GMT</lastBuildDate>
+<generator>quarto-1.4.553</generator>
+<lastBuildDate>Tue, 02 Jul 2019 12:00:00 GMT</lastBuildDate>
 <item>
   <title>FMDSim</title>
   <dc:creator>Hyesop </dc:creator>
-  <link>https://dataandcrowd.rbind.io/models/FMD/index.html</link>
+  <link>https://dataandcrowd.rbind.io/models/FMD/</link>
   <description><![CDATA[ 
+
 
 
 
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="https://dataandcrowd.rbind.io/models/FMD/FMD.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Foot-and-Mouth Disease</figcaption>
+<figcaption>Foot-and-Mouth Disease</figcaption>
 </figure>
 </div>
 <hr>
@@ -59,8 +60,8 @@
  ]]></description>
   <category>R</category>
   <category>ABM</category>
-  <guid>https://dataandcrowd.rbind.io/models/FMD/index.html</guid>
-  <pubDate>Tue, 02 Jul 2019 23:00:00 GMT</pubDate>
+  <guid>https://dataandcrowd.rbind.io/models/FMD/</guid>
+  <pubDate>Tue, 02 Jul 2019 12:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

@@ -26,8 +26,8 @@ website:
         href: publications.html
       - text: "Models"
         href: models.html
-      - text: "Blog"
-        href: blog.html
+      #- text: "Blog"
+      #  href: blog.html
       # - icon: rss
       #   href: blog.xml
   page-footer:

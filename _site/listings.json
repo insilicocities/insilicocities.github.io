@@ -1,9 +1,5 @@
 [
   {
-    "listing": "/blog.html",
-    "items": []
-  },
-  {
     "listing": "/models.html",
     "items": [
       "/models/TRAPSim/index.html",

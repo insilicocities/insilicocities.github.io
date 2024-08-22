@@ -17,19 +17,23 @@ about:
       url: "https://github.com/dataandcrowd"
     - text: Email
       url: "mailto:shinhyesop@gmail.com"
-    - text: Blog
-      url: "blog.html"
+    #- text: Blog
+    #  url: "blog.html"
     #- text: CV
     #  url: "cv.pdf"
 comments: false
+editor_options: 
+  chunk_output_type: console
 ---
 ::: {.column-page}
 
 ## Bio
 
-I’m a Research Associate at MRC/CSO Social and Public Health Sciences Unit (SPHSU) at the University of Glasgow, working on children's physical activity on the first half of my time and on simulating traffic flow and the impact of low emission zones in Scotland on the other half.
+I’m a Lecturer in GIScience at the School of Environment, University of Auckland.
 
-I am a quantitative geographer interested in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM), and open-source research. I completed my Ph.D at the University of Cambridge where my project looked at how air pollution and urbanisation can affect pedestrian’s exposure and the health consequences followed by the cumulative exposure using ABM. Before joining SPHSU, I worked on a project that unraveled the benefits of using crowdsourcing to help improve our understanding of positional services for under-represented groups e.g. gender, age, ethnicity.
+I am a quantitative geographer interested in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM), and open-source research. 
+
+I completed my Ph.D at the University of Cambridge where my project looked at how air pollution and urbanisation can affect pedestrian’s exposure and the health consequences followed by the cumulative exposure using ABM. Soon after, at the University of Glasgow School of Geographical and Earth Sciences, I worked on a project that unraveled the benefits of using crowdsourcing to help improve our understanding of positional services for under-represented groups e.g. gender, age, ethnicity. Then I moved to the Public Health School, where I worked on children's physical activity on the first half of my time and the other half on simulating traffic flow and the impact of low emission zones in Scotland.
 
 On this site I keep a list of [my publications](publications), [presentations](talks), and [models](models), as well as a [technical blog](blog.html).
 

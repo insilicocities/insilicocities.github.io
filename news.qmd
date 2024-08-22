@@ -3,6 +3,7 @@ toc: true
 freeze: true
 ---
 ## 2024
+* Apr 3rd: Started a new job as a lecturer in GIScience at the University of Auckland [profile](https://profiles.auckland.ac.nz/hyesop-shin)
 * Mar 31st: Informed a leave date for the MRC/CSO Social Public Health Sciences Unit, University of Glasgow
 * Feb 29th-Mar 1st: Exascale agent-based modelling workshop [https://exascale.hutton.ac.uk/hpc-abm](https://exascale.hutton.ac.uk/hpc-abm)
 * Feb 7th: Published a pre-print on arXiv & submitted it to journal (awaiting review)

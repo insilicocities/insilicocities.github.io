@@ -1,43 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://dataandcrowd.rbind.io/blog.html</loc>
-    <lastmod>2024-02-21T10:24:32.280Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dataandcrowd.rbind.io/cdi/index.html</loc>
-    <lastmod>2024-02-21T10:24:30.595Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dataandcrowd.rbind.io/index.html</loc>
-    <lastmod>2024-02-21T10:24:28.543Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dataandcrowd.rbind.io/models/SeoulHealthSim/index.html</loc>
-    <lastmod>2024-02-21T10:24:26.905Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dataandcrowd.rbind.io/news.html</loc>
-    <lastmod>2024-02-21T10:24:23.615Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dataandcrowd.rbind.io/models.html</loc>
-    <lastmod>2024-02-21T10:24:22.840Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dataandcrowd.rbind.io/models/TRAPSim/index.html</loc>
-    <lastmod>2024-02-21T10:24:25.258Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dataandcrowd.rbind.io/models/FMD/index.html</loc>
-    <lastmod>2024-02-21T10:24:27.744Z</lastmod>
+    <loc>https://dataandcrowd.rbind.io/portfolio/index.html</loc>
+    <lastmod>2024-08-22T05:14:18.531Z</lastmod>
   </url>
   <url>
     <loc>https://dataandcrowd.rbind.io/publications.html</loc>
-    <lastmod>2024-02-21T10:24:29.301Z</lastmod>
+    <lastmod>2024-08-22T05:14:18.665Z</lastmod>
   </url>
   <url>
-    <loc>https://dataandcrowd.rbind.io/portfolio/index.html</loc>
-    <lastmod>2024-02-21T10:24:31.518Z</lastmod>
+    <loc>https://dataandcrowd.rbind.io/models/FMD/index.html</loc>
+    <lastmod>2024-08-22T05:14:18.353Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dataandcrowd.rbind.io/models/TRAPSim/index.html</loc>
+    <lastmod>2024-08-22T05:14:18.358Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dataandcrowd.rbind.io/models.html</loc>
+    <lastmod>2024-08-22T05:14:18.346Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dataandcrowd.rbind.io/news.html</loc>
+    <lastmod>2024-08-22T05:16:34.752Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dataandcrowd.rbind.io/models/SeoulHealthSim/index.html</loc>
+    <lastmod>2024-08-22T05:14:18.356Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dataandcrowd.rbind.io/index.html</loc>
+    <lastmod>2024-08-22T05:22:09.603Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dataandcrowd.rbind.io/cdi/index.html</loc>
+    <lastmod>2024-08-22T05:14:18.336Z</lastmod>
   </url>
 </urlset>
