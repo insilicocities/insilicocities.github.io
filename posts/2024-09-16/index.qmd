@@ -1,0 +1,15 @@
+---
+title: "How to run R jobs across multiple (local) computers"
+description: "TIL this extremely, extremely easy thing"
+author:
+  - name: Hyesop Shin
+    url: {}
+date: "2023-03-03"
+categories: ["R", "Tutorials", "Spatial", "Data science"]
+format: 
+  html:
+    toc: true
+engine: knitr
+---
+
+Hi.

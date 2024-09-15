@@ -1,0 +1,15 @@
+{
+  "hash": "677aea37696bea6e6081b5588f011592",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"How to run R jobs across multiple (local) computers\"\ndescription: \"TIL this extremely, extremely easy thing\"\nauthor:\n  - name: Hyesop Shin\n    url: {}\ndate: \"2023-03-03\"\ncategories: [\"R\", \"Tutorials\", \"Spatial\", \"Data science\"]\nformat: \n  html:\n    toc: true\nengine: knitr\n---\n\n\nHi.\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

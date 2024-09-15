@@ -42,25 +42,25 @@
     "text": "TRAPSim\n\n\nA transport-health ABM that simulated commuters’ exposure to non-exhaust PM10 emissions to make a preliminary estimate of their health effects\n\n\n\nR\n\n\nNetLogo\n\n\nAir Pollution\n\n\n\n\n\n\n\n\n\nDec 1, 2021\n\n\nHyesop Shin\n\n\n\n\n\n\n\n\n\n\n\n\nSeoulHealthSim\n\n\nA cellular automata-based ABM investigating how differences in socio-demographics in Seoul districts entailed uneven health impacts attributed to PM10 exposure\n\n\n\nR\n\n\nNetLogo\n\n\n\n\n\n\n\n\n\nOct 21, 2020\n\n\nHyesop Shin\n\n\n\n\n\n\n\n\n\n\n\n\nFMDSim\n\n\nHow I simulated Foot-and-mouth disease with ABM.\n\n\n\nR\n\n\nABM\n\n\n\n\n\n\n\n\n\nJul 3, 2019\n\n\nHyesop\n\n\n\n\n\n\nNo matching items"
   },
   {
+    "objectID": "posts/2024-09-16/index.html",
+    "href": "posts/2024-09-16/index.html",
+    "title": "How to run R jobs across multiple (local) computers",
+    "section": "",
+    "text": "Hi."
+  },
+  {
+    "objectID": "posts/2024-09-16/index.html#footnotes",
+    "href": "posts/2024-09-16/index.html#footnotes",
+    "title": "How to run R jobs across multiple (local) computers",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nWith external access via tailscale.↩︎"
+  },
+  {
     "objectID": "news.html",
     "href": "news.html",
-    "title": "Hyesop Shin",
+    "title": "News and Updates",
     "section": "",
-    "text": "Apr 3rd: Started a new job as a lecturer in GIScience at the University of Auckland profile\nMar 31st: Informed a leave date for the MRC/CSO Social Public Health Sciences Unit, University of Glasgow\nFeb 29th-Mar 1st: Exascale agent-based modelling workshop https://exascale.hutton.ac.uk/hpc-abm\nFeb 7th: Published a pre-print on arXiv & submitted it to journal (awaiting review)"
-  },
-  {
-    "objectID": "news.html#section",
-    "href": "news.html#section",
-    "title": "Hyesop Shin",
-    "section": "",
-    "text": "Apr 3rd: Started a new job as a lecturer in GIScience at the University of Auckland profile\nMar 31st: Informed a leave date for the MRC/CSO Social Public Health Sciences Unit, University of Glasgow\nFeb 29th-Mar 1st: Exascale agent-based modelling workshop https://exascale.hutton.ac.uk/hpc-abm\nFeb 7th: Published a pre-print on arXiv & submitted it to journal (awaiting review)"
-  },
-  {
-    "objectID": "news.html#section-1",
-    "href": "news.html#section-1",
-    "title": "Hyesop Shin",
-    "section": "2023",
-    "text": "2023\n\nOct 16th: Accepted an offer to become a lecturer in GIScience at the School of Environment, University of Auckland\nSep 12th-15th: Presented at the Disruptive Movement Analysis (DMA) workshop at the GIScience conference (Leeds UK). The talk was entitled Assessing the Accuracy of Pathfinding Algorithms for Scottish Children’s Home-to-School Commutes: A Comparison with GPS Trajectories\nSep 4th-8th: Presented at the Social Simulation Conference 2023 (Glasgow, UK) Glasgow Low Emission Zone: Simulating the Change in Traffic Flow and the Following Health Outcome"
+    "text": "Order By\n       Default\n         \n          Title\n        \n         \n          Date - Oldest\n        \n         \n          Date - Newest\n        \n         \n          Author\n        \n     \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\nHow to run R jobs across multiple (local) computers\n\n\n\nR\n\n\nTutorials\n\n\nSpatial\n\n\nData science\n\n\n\nTIL this extremely, extremely easy thing\n\n\n\nHyesop Shin\n\n\nMar 3, 2023\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "models/SeoulHealthSim/index.html",
