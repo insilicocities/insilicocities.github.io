@@ -1,43 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://dataandcrowd.rbind.io/portfolio/index.html</loc>
-    <lastmod>2024-08-22T05:14:18.531Z</lastmod>
+    <loc>https://dataandcrowd.rbind.io/publications/uranium.html</loc>
+    <lastmod>2022-09-14T08:43:16.000Z</lastmod>
   </url>
   <url>
-    <loc>https://dataandcrowd.rbind.io/publications.html</loc>
-    <lastmod>2024-08-22T05:14:18.665Z</lastmod>
+    <loc>https://dataandcrowd.rbind.io/talks/index.html</loc>
+    <lastmod>2022-09-14T08:43:16.000Z</lastmod>
   </url>
   <url>
-    <loc>https://dataandcrowd.rbind.io/models/FMD/index.html</loc>
-    <lastmod>2024-08-22T05:14:18.353Z</lastmod>
+    <loc>https://dataandcrowd.rbind.io/research/index.html</loc>
+    <lastmod>2024-12-05T02:56:23.406Z</lastmod>
   </url>
   <url>
-    <loc>https://dataandcrowd.rbind.io/models/TRAPSim/index.html</loc>
-    <lastmod>2024-08-22T05:14:18.358Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dataandcrowd.rbind.io/models.html</loc>
-    <lastmod>2024-08-22T05:14:18.346Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dataandcrowd.rbind.io/posts/2024-09-16/index.html</loc>
-    <lastmod>2024-09-15T23:17:30.182Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dataandcrowd.rbind.io/news.html</loc>
-    <lastmod>2024-09-15T23:22:07.850Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dataandcrowd.rbind.io/models/SeoulHealthSim/index.html</loc>
+    <loc>https://dataandcrowd.rbind.io/research/SeoulHealthSim/index.html</loc>
     <lastmod>2024-08-22T05:14:18.356Z</lastmod>
   </url>
   <url>
-    <loc>https://dataandcrowd.rbind.io/index.html</loc>
-    <lastmod>2024-09-15T23:06:28.589Z</lastmod>
+    <loc>https://dataandcrowd.rbind.io/publications/index.html</loc>
+    <lastmod>2024-12-05T03:38:29.761Z</lastmod>
   </url>
   <url>
-    <loc>https://dataandcrowd.rbind.io/cdi/index.html</loc>
-    <lastmod>2024-08-22T05:14:18.336Z</lastmod>
+    <loc>https://dataandcrowd.rbind.io/index.html</loc>
+    <lastmod>2024-12-05T02:29:53.452Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dataandcrowd.rbind.io/blog/TestBlog/radioactivity.html</loc>
+    <lastmod>2022-09-14T08:43:16.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dataandcrowd.rbind.io/about/index.html</loc>
+    <lastmod>2024-12-05T02:31:09.941Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dataandcrowd.rbind.io/blog/index.html</loc>
+    <lastmod>2022-09-14T08:43:16.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dataandcrowd.rbind.io/news/index.html</loc>
+    <lastmod>2024-12-05T03:29:30.719Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dataandcrowd.rbind.io/research/FMD/index.html</loc>
+    <lastmod>2024-08-22T05:14:18.353Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dataandcrowd.rbind.io/research/TRAPSim/index.html</loc>
+    <lastmod>2024-12-05T02:51:16.217Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dataandcrowd.rbind.io/talks/french_academy_1901.html</loc>
+    <lastmod>2022-09-14T08:43:16.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dataandcrowd.rbind.io/teaching/index.html</loc>
+    <lastmod>2022-09-14T08:43:16.000Z</lastmod>
   </url>
 </urlset>

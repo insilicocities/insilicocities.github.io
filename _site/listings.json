@@ -1,16 +1,28 @@
 [
   {
-    "listing": "/models.html",
+    "listing": "/talks/index.html",
     "items": [
-      "/models/TRAPSim/index.html",
-      "/models/SeoulHealthSim/index.html",
-      "/models/FMD/index.html"
+      "/talks/french_academy_1901.html"
     ]
   },
   {
-    "listing": "/news.html",
+    "listing": "/research/index.html",
     "items": [
-      "/posts/2024-09-16/index.html"
+      "/research/TRAPSim/index.html",
+      "/research/SeoulHealthSim/index.html",
+      "/research/FMD/index.html"
+    ]
+  },
+  {
+    "listing": "/publications/index.html",
+    "items": [
+      "/publications/uranium.html"
+    ]
+  },
+  {
+    "listing": "/blog/index.html",
+    "items": [
+      "/blog/TestBlog/radioactivity.html"
     ]
   }
 ]

@@ -1,0 +1,18 @@
+# News and Updates
+
+
+## 2024
+* Dec 2nd: Working with two Summer Research Interns on 1) Creating a Walkability Index for Primary School Children in NZ, and 2) Creating a Web Dashboard that will run Public Transport status
+* Nov 11th: Appointed as a Early Career Editorial Board in Health and Place Journal for two years! [URL](https://www.sciencedirect.com/journal/health-and-place/about/editorial-board)
+* Apr 3rd: Started a new job as a lecturer in GIScience at the University of Auckland [profile](https://profiles.auckland.ac.nz/hyesop-shin)
+* Mar 31st: Informed a leave date for the MRC/CSO Social Public Health Sciences Unit, University of Glasgow
+* Feb 29th-Mar 1st: Exascale agent-based modelling workshop [https://exascale.hutton.ac.uk/hpc-abm](https://exascale.hutton.ac.uk/hpc-abm)
+* Feb 7th: Published a pre-print on arXiv & submitted it to journal (awaiting review)
+
+
+## 2023
+* Oct 16th: Accepted an offer to become a lecturer in GIScience at the School of Environment, University of Auckland
+* Sep 12th-15th: Presented at the Disruptive Movement Analysis (DMA) workshop at the GIScience conference (Leeds UK). The talk was entitled *Assessing the Accuracy of Pathfinding Algorithms for Scottish Children’s Home-to-School Commutes: A Comparison with GPS Trajectories*
+* Sep 4th-8th: Presented at the Social Simulation Conference 2023 (Glasgow, UK) *Glasgow Low Emission Zone: Simulating the Change in Traffic Flow and the Following Health Outcome*
+
+

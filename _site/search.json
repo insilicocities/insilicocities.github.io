@@ -1,114 +1,121 @@
 [
   {
-    "objectID": "portfolio/index.html",
-    "href": "portfolio/index.html",
-    "title": "\nVisuals\n",
+    "objectID": "publications/uranium.html",
+    "href": "publications/uranium.html",
+    "title": "Sur la pénétration des rayons de Becquerel non déviables par le champ magnétique",
     "section": "",
-    "text": "Mike Mahoney: Visual Art\n\n\n\n\n\n\n\n\nVisuals\n\n\nClick any image to see a larger version. Click on the right half of the image (or press the right arrow key) to see the next image; click the left half (or press the left arrow) to go back.\n\n\nJump to section: maps (digital maps, plotter drawings, 3D), generative (trees, curves).\n\n\n\n\n\nMaps\n\n\nDigital Maps\n\n\n                  \n\n\n3D Maps\n\n\n        \n\n\nPlotter Drawings\n\n\nDrawn with an AxiDraw V3 pen plotter.\n\n\n \n\n\n\nGenerative\n\n\nHave a Tree\n\n\nGeometric patterns made by growing lines at various angles and decay rates. Play with the system for yourself at this link!\n\n\n    \n\n\nCurves\n\n\n\n\n                                \n\n\nMiscellaneous"
+    "text": "Abstract goes here\nPlus any other information such as supplementary materials."
   },
   {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Hyesop Shin",
+    "objectID": "talks/index.html",
+    "href": "talks/index.html",
+    "title": "Talks I’ve given",
     "section": "",
-    "text": "Here is a list of my publications. However, I note that the most up-to-date board would be my university webpage and Google Scholar."
+    "text": "Talks I’ve given\n\n\n\n\n\n\n\n\n\n\n   \n     \n     \n       Order By\n       Default\n         \n          Date - Oldest\n        \n         \n          Date - Newest\n        \n         \n          Title\n        \n     \n  \n    \n      \n      \n    \n\n\n\n\n\nDate\n\n\nTitle\n\n\nVenue\n\n\n\n\n\n\n30 Jun 1901\n\n\nAdventures with Uranium Rays\n\n\nFrench Academy, Paris\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "publications.html#publications",
-    "href": "publications.html#publications",
-    "title": "Hyesop Shin",
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Research Portfolio",
     "section": "",
-    "text": "Here is a list of my publications. However, I note that the most up-to-date board would be my university webpage and Google Scholar."
+    "text": "Research Portfolio\n\n\n\n\n\n\n\n   \n     \n     \n       Order By\n       Default\n         \n          Title\n        \n         \n          Date - Oldest\n        \n         \n          Date - Newest\n        \n         \n          Author\n        \n     \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\nTRAPSim\n\n\n\nR\n\n\nNetLogo\n\n\nAir Pollution\n\n\n\n\n\n\n\nHyesop Shin\n\n\n01 Dec 2021\n\n\n\n\n\n\n\n\n\n\n\n\nSeoulHealthSim\n\n\n\nR\n\n\nNetLogo\n\n\n\n\n\n\n\nHyesop Shin\n\n\n21 Oct 2020\n\n\n\n\n\n\n\n\n\n\n\n\nFMDSim\n\n\n\nR\n\n\nABM\n\n\n\n\n\n\n\nHyesop\n\n\n03 Jul 2019\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "models/FMD/index.html",
-    "href": "models/FMD/index.html",
-    "title": "FMDSim",
-    "section": "",
-    "text": "Foot-and-Mouth Disease\n\n\n\nClick here to to play\n\n들어가며\n여러분 혹시 구제역의 전국적 유행에 대해서 들어보셨나요? 구제역 대유행은 2010년 말 경북 안동에서 창궐하여 전라와 제주를 제외한 전국농장을 강타하였으며 이듬해 5월 종식되었던 정말 잊지 못할 사건이었습니다. 6개월동안 전국적으로 비상이었고 삼겹살 가격은 폭등했었죠. 슬픈사실은 바이러스 방지책으로 감염농가에서는 부득이하게 감염동물을 살처분하였고, 조기종식을 위해 고속도로IC 및 농가주변 통과하는 모든 차량들을 대상으로 살균소독을 실시했었답니다.\n저는 행위자기반모형의 강점인 개인의 이동과 상호작용을 통한 시스템의 변화가 구제역의 창궐과 확산과정과 유사한 점을 주목하였고, 다양한 위험인자(Risk Factors)를 대입하여 확산이 얼마나 빨리 퍼지는지를 비교하였다.\n\n\n실험의 가정\n실험모형에서 행위자는 가축(돼지, 소), 차량이며 농장위치와 가축 두수를 무작위로 배치하였고, 전체가축 중 무작위로 선택된 한 마리의 감염으로 시작됩니다. 구제역 병원체가 사람의 옷이나 차량바퀴를 통해서도 감염된다는 역학조사에 기초하여, 차량의 이동을 통해서만 병원체가 전파된다고 가정했습니다. 이 연구는 확산유발 인자로 기온과 농장밀도를, 확산저지 인자로 살균소독을 실험하였습니다. 시간단위는 편의상 초로 설정하였습니다.\n\n\n실험1: 축산농장 내 가축의 밀도\n구제역이 삽시간에 확산된 배경에는 밀집사육 방식이 주요한 원인으로 꼽혔답니다. 축산업계에서는 사료의 저장 및 오물관리가 가능한 장소가 제한되며, 험준한 산지지형을 피해서 짓다 보니 밀집사육은 불가피하다고 말합니다.\n첫번째 실험은 농장의 면적에 변화를 주어 집단감염의 속도를 비교합니다. 가상세계에서는 농장의 밀도를 조절하기 위해 동물의 두수는 고정하고 농장 30개는 밀도낮음, 농장 10개는 밀도높음으로 간주하였습니다. 첫 확진농장에서 전체가축이 감염되는 시간은 평균 34초가 소요되었고, 전역적 확산은 농장 밀도낮음 기준 평균 553초, 농장밀도 높음 기준 평균 277초가 소요되었지요. 이처럼 감염률이 비슷해도 농장밀도의 차이에 따라 평균 2배 빠른 속도로 확산된 것입니다.\n\n\n실험2: 기온의 영향\n구제역의 확산은 기온의 영향도 컸었지요. Park et al. (2013)의 연구에 따르면, 기온이 영하로 내려가고 습도가 낮은 겨울철에 바이러스의 전파가 최적상태가 된다고 해요. 더군다나 추운 날씨 속에서 무리한 진단과 방역이 어려웠을 것이므로 바이러스 확산은 걷잡을 수 없이 진행되었을 것으로 추측됩니다. 따라서 이번 실험은 기온이 영하3도, 영하10도 일 때 확산속도의 차이를 모의하였습니다. 농장밀도 낮음 기준으로 모의한 결과, 전역적 확산은 영하5도 일 때 441초, 그리고 영하10도일 때 316초만에 이루어졌습니다.\n\n\n실험3: 살균소독의 효과\n살균소독은 실제로 고속도로IC나 농가주변을 지나는 일반차량까지 거쳐야 했던 분무 형태의 소독이었습니다. 살균소독의 효과는 50%정도로 설정하였습니다 (국가가축방역시스템). 즉, 차량에 바이러스 성분이 붙어있어도 50%의 확률로 제거한다는 것이죠. 살균소독을 시행했을 때와 그렇지 않았을 때를 비교한 결과, 120-160초가 차이가 발생했습니다. 무슨 말이냐 하면, 살균소독은 확산 억제제로서 충분히 기능을 하며 백신이 개발되기 전에 활용할 최적의 카드일 수 있습니다.\n\n\n마무리\n이상 세 가지 실험을 통해 구제역 전역적 확산을 위험인자와 회복인자를 통해서 모의하였습니다. 그런데 실험변수가 독립적이 아니라 상호 영향을 주고받기 때문에 이를 해석할 때 주의가 필요하다. 즉, ‘농장밀도가 구제역 확산에 가장 큰 영향을 주는 변수이다’, 혹은 ’기온이 낮을수록 영향이 더 크다’라는 해석이 아니라, ’농장밀도가 높고 기온이 영하10도 일 때의 확산속도가 2배 더 빨랐다’라는 것이 옳습니다. 이 실험은 실제사례를 단순하지만 명료한 이해를 돕는다는 측면에서 ’예증모형 (Illustrative Model)’에 가깝구요. 그러나 모델 구축단계에서 많은 제약조건이 부여되기 때문에 모형결과에 대한 과대해석은 금물입니다 (Edmonds et al., 2020). 다른 이야기들도 많지만 이야기는 여기서 마칠게요. 혹시 궁금한 점 있으면 주저 말고 메일 혹은 트윗(@hyesop) 남겨주세요!"
-  },
-  {
-    "objectID": "models/TRAPSim/index.html",
-    "href": "models/TRAPSim/index.html",
-    "title": "TRAPSim",
-    "section": "",
-    "text": "This model was a transport-health ABM (TRAPSim) that simulated commuters’ exposure to non-exhaust PM10 emissions to make a preliminary estimate of their health effects. In NetLogo, I applied an A-star algorithm to assign the vehicles’ trajectories to their destinations, and a Local Search algorithm to assign pedestrians mobility patterns. The model also had traffic signals to enforce the vehicles to stop and go, and during their acceleration and deceleration, the vehicles produced more particles to the air. The findings of this study indicated that pedestrians who had longer commute hours and more exposure to ambient particulates have had additional health loss compared to the intra-urban drivers, although the emergence of health risk appeared to drivers when 10 was persistently high for a few days. The outcomes were presented as a full proceeding paper at European Social Simulation Conference 2021 (accepted for Springer publication in 2022). I am expecting to find more collaboration opportunities associated with non-exhaust emission as well as broader traffic simulation approaches."
-  },
-  {
-    "objectID": "models.html",
-    "href": "models.html",
-    "title": "Models",
-    "section": "",
-    "text": "TRAPSim\n\n\nA transport-health ABM that simulated commuters’ exposure to non-exhaust PM10 emissions to make a preliminary estimate of their health effects\n\n\n\nR\n\n\nNetLogo\n\n\nAir Pollution\n\n\n\n\n\n\n\n\n\nDec 1, 2021\n\n\nHyesop Shin\n\n\n\n\n\n\n\n\n\n\n\n\nSeoulHealthSim\n\n\nA cellular automata-based ABM investigating how differences in socio-demographics in Seoul districts entailed uneven health impacts attributed to PM10 exposure\n\n\n\nR\n\n\nNetLogo\n\n\n\n\n\n\n\n\n\nOct 21, 2020\n\n\nHyesop Shin\n\n\n\n\n\n\n\n\n\n\n\n\nFMDSim\n\n\nHow I simulated Foot-and-mouth disease with ABM.\n\n\n\nR\n\n\nABM\n\n\n\n\n\n\n\n\n\nJul 3, 2019\n\n\nHyesop\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "posts/2024-09-16/index.html",
-    "href": "posts/2024-09-16/index.html",
-    "title": "How to run R jobs across multiple (local) computers",
-    "section": "",
-    "text": "Hi."
-  },
-  {
-    "objectID": "posts/2024-09-16/index.html#footnotes",
-    "href": "posts/2024-09-16/index.html#footnotes",
-    "title": "How to run R jobs across multiple (local) computers",
-    "section": "Footnotes",
-    "text": "Footnotes\n\n\nWith external access via tailscale.↩︎"
-  },
-  {
-    "objectID": "news.html",
-    "href": "news.html",
-    "title": "News and Updates",
-    "section": "",
-    "text": "Order By\n       Default\n         \n          Title\n        \n         \n          Date - Oldest\n        \n         \n          Date - Newest\n        \n         \n          Author\n        \n     \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\nHow to run R jobs across multiple (local) computers\n\n\n\nR\n\n\nTutorials\n\n\nSpatial\n\n\nData science\n\n\n\nTIL this extremely, extremely easy thing\n\n\n\nHyesop Shin\n\n\nMar 3, 2023\n\n\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "models/SeoulHealthSim/index.html",
-    "href": "models/SeoulHealthSim/index.html",
+    "objectID": "research/SeoulHealthSim/index.html",
+    "href": "research/SeoulHealthSim/index.html",
     "title": "SeoulHealthSim",
     "section": "",
     "text": "NetLogo\n\n\nThis project evaluates the health effects of long-term exposure to PM in Seoul districts. An in silico agent-based model (ABM) is used to simulate travel patterns of individuals according to their origins and destinations. During the simulation, each person, with their inherent socio-economic attributes and allocated origin and destination location, is assumed to commute to and from the same places for 10 consecutive years while a nominal measure of their health is set to decrease whenever the concentration of PM10 exceeds the national standard."
+  },
+  {
+    "objectID": "publications/index.html",
+    "href": "publications/index.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Publications\nHere is a list of my publications. However, I note that the most up-to-date board would be my university webpage and Google Scholar.\n\n\n\n\n\n\n\n   \n     \n     \n       Order By\n       Default\n         \n          Date - Oldest\n        \n         \n          Date - Newest\n        \n         \n          Title\n        \n         \n          Author\n        \n     \n  \n    \n      \n      \n    \n\n\n\n\n  \n    Marie Skłodowska-Curie (1900) Sur la pénétration des rayons de Becquerel non déviables par le champ magnétique. CR Acad Sci, 130, 76-79..\n  \n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Hyesop Shin",
     "section": "",
-    "text": "I’m a Lecturer in GIScience at the School of Environment, University of Auckland.\nI am a quantitative geographer interested in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM), and open-source research.\nI completed my Ph.D at the University of Cambridge where my project looked at how air pollution and urbanisation can affect pedestrian’s exposure and the health consequences followed by the cumulative exposure using ABM. Soon after, at the University of Glasgow School of Geographical and Earth Sciences, I worked on a project that unraveled the benefits of using crowdsourcing to help improve our understanding of positional services for under-represented groups e.g. gender, age, ethnicity. Then I moved to the Public Health School, where I worked on children’s physical activity on the first half of my time and the other half on simulating traffic flow and the impact of low emission zones in Scotland.\nOn this site I keep a list of my publications, presentations, and models, as well as a technical blog.\n\n\n\n\n\n\n\nHow simulation techniques can be used to measure population exposure to high levels of PM2.5: A case study of London. Hyesop Shin, Air Quality News (Paywall for full version), and the short version published in Royal Geographical Society\nSimulating the Glasgow Low Emission Zone. Presented in the European Social Simulation Conference. Published version coming soon\nTRAPSim: An agent-based model to estimate personal exposure to non-exhaust road emissions in central Seoul (2023) https://doi.org/10.1016/j.compenvurbsys.2022.101894\n\n\n\nscottishdata | Geospatial and Population Data related to Scotland | To arrive in 2024"
+    "text": "Lecturer (i.e. Assitant Professor) in GIScience School of Environment University of Auckland Auckland New Zealand"
   },
   {
-    "objectID": "index.html#bio",
-    "href": "index.html#bio",
+    "objectID": "index.html#hyesop-shin",
+    "href": "index.html#hyesop-shin",
     "title": "Hyesop Shin",
     "section": "",
-    "text": "I’m a Lecturer in GIScience at the School of Environment, University of Auckland.\nI am a quantitative geographer interested in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM), and open-source research.\nI completed my Ph.D at the University of Cambridge where my project looked at how air pollution and urbanisation can affect pedestrian’s exposure and the health consequences followed by the cumulative exposure using ABM. Soon after, at the University of Glasgow School of Geographical and Earth Sciences, I worked on a project that unraveled the benefits of using crowdsourcing to help improve our understanding of positional services for under-represented groups e.g. gender, age, ethnicity. Then I moved to the Public Health School, where I worked on children’s physical activity on the first half of my time and the other half on simulating traffic flow and the impact of low emission zones in Scotland.\nOn this site I keep a list of my publications, presentations, and models, as well as a technical blog."
+    "text": "Lecturer (i.e. Assitant Professor) in GIScience School of Environment University of Auckland Auckland New Zealand"
   },
   {
-    "objectID": "index.html#selected-projects",
-    "href": "index.html#selected-projects",
-    "title": "Hyesop Shin",
+    "objectID": "blog/TestBlog/radioactivity.html",
+    "href": "blog/TestBlog/radioactivity.html",
+    "title": "My xray experiments",
     "section": "",
-    "text": "How simulation techniques can be used to measure population exposure to high levels of PM2.5: A case study of London. Hyesop Shin, Air Quality News (Paywall for full version), and the short version published in Royal Geographical Society\nSimulating the Glasgow Low Emission Zone. Presented in the European Social Simulation Conference. Published version coming soon\nTRAPSim: An agent-based model to estimate personal exposure to non-exhaust road emissions in central Seoul (2023) https://doi.org/10.1016/j.compenvurbsys.2022.101894\n\n\n\nscottishdata | Geospatial and Population Data related to Scotland | To arrive in 2024"
+    "text": "I’ve been playing with uranium rays …"
   },
   {
-    "objectID": "cdi/index.html",
-    "href": "cdi/index.html",
-    "title": "Accessing the USGS National Map and making 3D landscapes with terrainr",
+    "objectID": "about/index.html",
+    "href": "about/index.html",
+    "title": "About me",
     "section": "",
-    "text": "This is an R Markdown document containing code for the workshop “Accessing the USGS National Map and making 3D maps with terrainr”, held virtually on 2021-05-28. If you want to follow along with the workshop as we go, click this link to download the R Markdown notebook.\nIf you’re not familiar with R Markdown, this document lets us write both plain text and code in a single document. Document sections inside three ` marks are called “code chunks”:\nplot(Orange)\nA single line in a code chunk can be run by pressing Control+Enter with your cursor on the line. The entire chunk can be run by pressing Control+Shift+Enter with your cursor inside the chunk."
+    "text": "About me\nI’m a Lecturer in GIScience at the School of Environment, University of Auckland (Māori name: Waipapa Taumata Rau).\nI am a quantitative geographer (proud!) with interests in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM) and open source research.\nWhile I mostly teach broader GIScience methods and their applications, which are ‘top-down’ (i.e. get the data, explore the data and find a suitable spatial model), I most enjoy doing research in ABM, where you have to think ‘bottom-up’, e.g. how do you get people to stop at the traffic light and move when they see the green man? It really fascinates my understanding of human cognition. I am not an ML/DL geek or a hardcore compsci dude, but I consider myself a good enough coder to answer my research questions.\nI have done research on traffic, exposure to air pollution, crowdsourcing (OpenStreetMap), and even comparing routing engines to determine the similarity of children’s walking behaviour. I have jumped between disciplines, starting in the Department of Geography, then moving to the Earth Sciences, then to Public Health, and here in Auckland I am based in the School of Environment. I also live far from home, in South Korea (GMT + 9), have lived in the UK (GMT + 0), and am now in New Zealand (GMT + 13). Life as an expat is never easy, but I find it a privilege to learn about different lifestyles and environments, and how surprisingly people adapt to them. Yes, I am a fairly young academic who is interested in our world using niche tools.\nI also like to chat about very local things (e.g. why on earth does Mt. Wellington have a rugby pitch near its summit?), but not as much about very global things.\nLast but not least, my name Hyesop is hard to pronounce. But you can do your best to say H e (just the “H” sound and the “e” as /e/), then “sop”. I keep “JD” as my Starbucks name."
   },
   {
-    "objectID": "cdi/index.html#example",
-    "href": "cdi/index.html#example",
-    "title": "Accessing the USGS National Map and making 3D landscapes with terrainr",
-    "section": "Example",
-    "text": "Example\nNow that we’ve seen a basic workflow using terrainr to pull layers from the National Map and plot with ggplot2, let’s have some fun with it! Starting with the latitude and longitude coordinates for a new site, we’ll create an sf object and add a spatial buffer around it like before.\n\n# yosemite NP\nsite &lt;- data.frame(lat = 37.7456, lng = -119.5521)\n\n# convert to sf object and assign coordinate reference system \nsite_sf &lt;- st_as_sf(site, coords = c(\"lng\",\"lat\"), crs = 4326)\n\n# buffer around point\nsite_bbox &lt;- set_bbox_side_length(site_sf, 10, \"km\")\n\nNow, to pull some data using terrainr. In the previous example we looked at elevation and orthoimagery. Other supported services are: nhd, govunits, contours, geonames, NHDPlus_HR, structures, transportation, and wbd. More info here: https://docs.ropensci.org/terrainr/#available-datasets\nLet’s try elevation and contours this time:\n\nwith_progress(\n  site_tiles &lt;- get_tiles(site_bbox, \n                            output_prefix = \"yosemite_np_5m\",\n                            services = c(\"elevation\", \"contours\"),\n                            resolution = 5)\n)\n\nsite_tiles\n\n$elevation\n[1] \"yosemite_np_5m_3DEPElevation_1_1.tif\"\n\n$contours\n[1] \"yosemite_np_5m_contours_1_1.tif\"\n\n\nNow we can convert the elevation and contour layers to plot with ggplot2. The contours layer is an RGBA multi-band raster layer, similar to the orthoimagery.\n\nelevation &lt;- raster(site_tiles$elevation)\ncontours &lt;- stack(site_tiles$contours)\n\n# look at structure of contours raster - has 4 layers\ncontours\n\nclass      : RasterStack \ndimensions : 2000, 1999, 3998000, 4  (nrow, ncol, ncell, nlayers)\nresolution : 0.00005689511, 0.00005689511  (x, y)\nextent     : -119.6089, -119.4952, 37.68869, 37.80248  (xmin, xmax, ymin, ymax)\ncrs        : +proj=longlat +datum=WGS84 +no_defs \nnames      :     lyr.1,     lyr.2,     lyr.3,     lyr.4 \nmin values : 0.6000000, 0.4117647, 0.2235294, 0.0000000 \nmax values :         1,         1,         1,         1 \n\n\nRGBA has 4 channels: red, green, blue, and alpha. The 4th channel, alpha, is like opacity. In this case, alpha is 0 in cells without contour lines and 1 where contours exist.\n\nggplot() + \n  geom_spatial_rgb(data = contours,\n                   mapping = aes(x, y, r = red, g = green, b = blue)) + \n  coord_sf(crs = 4326) + \n  theme_void()\n\n\n\n\n\n\n\n\nContours reflect elevation, so let’s make it so! The next chunk stacks elevation and contours together and coverts to a dataframe to plot using geom_raster with ggplot2. Then, using the alpha channel, the dataframe is filtered to just the contour lines, and elevation values are used in the color scale.\n\ncontour_stack &lt;- stack(elevation, contours)\ncontour_df &lt;- as.data.frame(contour_stack, xy = TRUE)\n\nnames(contour_df) &lt;- c(\"x\", \"y\", \"z\", \"r\", \"g\", \"b\", \"a\") # longitude, latitude, elevation, red, green, blue, alpha\n\ncontour_lines &lt;- contour_df[contour_df$a != 0, ]\n\n## plot it!\nggplot(data = contour_lines)+\n  geom_raster(mapping = aes(x, y, fill = z))+\n  theme_void()+\n  theme(plot.background = element_rect(fill=\"black\"),\n        plot.title = element_text(color=\"white\"),\n        legend.position = \"none\")+\n  coord_sf(crs = 4326)+\n  scale_fill_scico(palette=\"imola\", direction = 1)+\n  ggtitle(paste(\"Half dome\", site$lat, site$lng))\n\n\n\n\n\n\n\n\nThis chart uses the scico package for color scale. Scico (https://github.com/thomasp85/scico) offers a selection of color palettes developed for scientific applications. They are perceptually uniform to represent data fairly, and universally readable by both color-vision deficient and color-blind people.\n\nscico_palette_show() # to see all palette options\n\n\n\n\n\n\n\n\nFor the purposes of the workshop, we’re avoiding large downloads. But if we were to increase the resolution even more, say to 1m, terrainr might break up the focal region into multiple tiles:\n\n## warning: running this code chunk will take over 5 minutes to complete\nwith_progress(\n  site_tiles_1 &lt;- get_tiles(site_bbox, \n                            output_prefix = \"yosemite_np_10m\",\n                            services = c(\"elevation\", \"contours\"),\n                            resolution = 1)\n)\n\nsite_tiles_1\n\nIn which case they can be merged together using merge_rasters\n\nmerge_el &lt;- terrainr::merge_rasters(site_tiles_1$elevation, \n                          tempfile(fileext = \".tif\"))\n\nmerge_co &lt;- terrainr::merge_rasters(site_tiles_1$contours, \n                          tempfile(fileext = \".tif\"))"
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "My blog",
+    "section": "",
+    "text": "Order By\n       Default\n         \n          Title\n        \n         \n          Date - Oldest\n        \n         \n          Date - Newest\n        \n         \n          Author\n        \n     \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nMy xray experiments\n\n\n\n\n\n\nphysics\n\n\nchemistry\n\n\nradiation\n\n\n\n\n\n\n\n\n\n07 09 02\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "cdi/index.html#on-your-own",
-    "href": "cdi/index.html#on-your-own",
-    "title": "Accessing the USGS National Map and making 3D landscapes with terrainr",
-    "section": "On your own",
-    "text": "On your own\nUse the dataframe below to pull new starting coordinates and recreate the map in a new location, with new layer, or maybe a new color palette. Share what you made in the chat!\n\n# dataframe of cool places in the US\nplaces &lt;- structure(list(name = c(\"half dome\", \"moki dugway\", \"badwater basin\", \n\"mount whitney\", \"monument valley navajo tribal park\", \"devil's lake\", \n\"cadillac mountain\", \"mcafee knob\", \"sleeping bear dunes \", \"grand canyon\", \n\"miguel's pizza at red river gorge\", \"between cumberland and blue ridge mountains\", \n\"missouri river floodplain and bluff\", \"shawangunk mountains\", \n\"lake winnipesaukee, new hampshire\", \"mount washington, new hampshire\", \n\"gravity hill, pa\", \"orcas island\", \"grand canyon of yellowstone\", \n\"mauna loa\", \"tetons\", \"rocky mountain biological station\"), \n    lat = c(37.746036, 37.302306, 36.250278, 36.578581, 36.983333, \n    43.420033, 44.35127, 37.392487, 44.878727, 36.2388, 37.783004, \n    37.1177098, 38.568762, 41.72469, 43.606096, 44.270504, 40.153283, \n    48.654167, 44.895556, 19.479444, 43.75, 38.958611), lng = c(-119.53294, \n    -109.968944, -116.825833, -118.291995, -110.100411, -89.737405, \n    -68.22649, -80.036298, -86.066458, -112.350427, -83.682861, \n    -81.132816, -90.883408, -74.204946, -71.338624, -71.303115, \n    -76.839954, -122.938333, -110.389444, -155.602778, -110.833333, \n    -106.987778)), class = \"data.frame\", row.names = c(NA, -22L\n))\n\n# randomly pick one row from the dataframe above\nsite &lt;- places[sample(nrow(places), 1), ]\n\n# Or set your own by changing the values below and uncommenting\n# site &lt;- data.frame(ï..name = \"skywalk @ grand canyon\", lat = 36.011827, lng = -113.810931) \n\n# convert to sf object and assign coordinate reference system \nsite_sf &lt;- st_as_sf(site, coords = c(\"lng\",\"lat\"), crs = 4326)\n\n# buffer around point\nsite_bbox &lt;- set_bbox_side_length(site_sf, 10, \"km\")\n\n# keep going! Using code from previous steps, make the rest of the map.\n\n# Create site name for use as filenames:\nsite_fn &lt;- gsub(\" \", \"_\", gsub(\"[[:punct:]]\", \"\", site$name))\n\n# Download the appropriate data for your site from The National Map\nwith_progress(\n  site_tiles &lt;- get_tiles(site_bbox, \n                          output_prefix = sprintf(\"%s_5m\", site_fn),\n                          services = c(\"elevation\", \"contours\"),\n                          resolution = 5)\n)\n\n# COnvert to a raster stack\nelevation &lt;- raster(site_tiles$elevation)\ncontours &lt;- stack(site_tiles$contours)\ncontour_stack &lt;- stack(elevation, contours)\ncontour_df &lt;- as.data.frame(contour_stack, xy = TRUE)\nnames(contour_df) &lt;- c(\"x\", \"y\", \"z\", \"r\", \"g\", \"b\", \"a\") # longitude, latitude, elevation, red, green, blue, alpha\n\n# Remove zero elevations\ncontour_lines &lt;- contour_df[contour_df$a != 0, ]\n\n## plot it!\nggplot(data = contour_lines)+\n  geom_raster(mapping = aes(x, y, fill = z))+\n  theme_void()+\n  theme(plot.background = element_rect(fill=\"black\"),\n        plot.title = element_text(color=\"white\"),\n        legend.position = \"none\")+\n  coord_sf(crs = 4326)+\n  # Change the color palette used by editing the `palette` argument below!!\n  scale_fill_scico(palette=\"imola\", direction = 1)+\n  ggtitle(paste(site$name, site$lat, site$lng))\n\n\n\n\n\n\n\n# If you want to save a higher resolution version (it makes the lines a little sharper)\n# Run this after printing your plot:\n# ggsave(sprintf(\"whimsical_topomap_terrainr_%s.png\", site_fn), width=5, height=8)"
+    "objectID": "news/index.html",
+    "href": "news/index.html",
+    "title": "News and Updates",
+    "section": "",
+    "text": "Dec 2nd: Working with two Summer Research Interns on 1) Creating a Walkability Index for Primary School Children in NZ, and 2) Creating a Web Dashboard that will run Public Transport status\nNov 11th: Appointed as a Early Career Editorial Board in Health and Place Journal for two years! URL\nApr 3rd: Started a new job as a lecturer in GIScience at the University of Auckland profile\nMar 31st: Informed a leave date for the MRC/CSO Social Public Health Sciences Unit, University of Glasgow\nFeb 29th-Mar 1st: Exascale agent-based modelling workshop https://exascale.hutton.ac.uk/hpc-abm\nFeb 7th: Published a pre-print on arXiv & submitted it to journal (awaiting review)\n\n\n\n\n\nOct 16th: Accepted an offer to become a lecturer in GIScience at the School of Environment, University of Auckland\nSep 12th-15th: Presented at the Disruptive Movement Analysis (DMA) workshop at the GIScience conference (Leeds UK). The talk was entitled Assessing the Accuracy of Pathfinding Algorithms for Scottish Children’s Home-to-School Commutes: A Comparison with GPS Trajectories\nSep 4th-8th: Presented at the Social Simulation Conference 2023 (Glasgow, UK) Glasgow Low Emission Zone: Simulating the Change in Traffic Flow and the Following Health Outcome"
+  },
+  {
+    "objectID": "news/index.html#section",
+    "href": "news/index.html#section",
+    "title": "News and Updates",
+    "section": "",
+    "text": "Dec 2nd: Working with two Summer Research Interns on 1) Creating a Walkability Index for Primary School Children in NZ, and 2) Creating a Web Dashboard that will run Public Transport status\nNov 11th: Appointed as a Early Career Editorial Board in Health and Place Journal for two years! URL\nApr 3rd: Started a new job as a lecturer in GIScience at the University of Auckland profile\nMar 31st: Informed a leave date for the MRC/CSO Social Public Health Sciences Unit, University of Glasgow\nFeb 29th-Mar 1st: Exascale agent-based modelling workshop https://exascale.hutton.ac.uk/hpc-abm\nFeb 7th: Published a pre-print on arXiv & submitted it to journal (awaiting review)"
+  },
+  {
+    "objectID": "news/index.html#section-1",
+    "href": "news/index.html#section-1",
+    "title": "News and Updates",
+    "section": "",
+    "text": "Oct 16th: Accepted an offer to become a lecturer in GIScience at the School of Environment, University of Auckland\nSep 12th-15th: Presented at the Disruptive Movement Analysis (DMA) workshop at the GIScience conference (Leeds UK). The talk was entitled Assessing the Accuracy of Pathfinding Algorithms for Scottish Children’s Home-to-School Commutes: A Comparison with GPS Trajectories\nSep 4th-8th: Presented at the Social Simulation Conference 2023 (Glasgow, UK) Glasgow Low Emission Zone: Simulating the Change in Traffic Flow and the Following Health Outcome"
+  },
+  {
+    "objectID": "research/FMD/index.html",
+    "href": "research/FMD/index.html",
+    "title": "FMDSim",
+    "section": "",
+    "text": "Foot-and-Mouth Disease\n\n\n\nClick here to to play\n\n들어가며\n여러분 혹시 구제역의 전국적 유행에 대해서 들어보셨나요? 구제역 대유행은 2010년 말 경북 안동에서 창궐하여 전라와 제주를 제외한 전국농장을 강타하였으며 이듬해 5월 종식되었던 정말 잊지 못할 사건이었습니다. 6개월동안 전국적으로 비상이었고 삼겹살 가격은 폭등했었죠. 슬픈사실은 바이러스 방지책으로 감염농가에서는 부득이하게 감염동물을 살처분하였고, 조기종식을 위해 고속도로IC 및 농가주변 통과하는 모든 차량들을 대상으로 살균소독을 실시했었답니다.\n저는 행위자기반모형의 강점인 개인의 이동과 상호작용을 통한 시스템의 변화가 구제역의 창궐과 확산과정과 유사한 점을 주목하였고, 다양한 위험인자(Risk Factors)를 대입하여 확산이 얼마나 빨리 퍼지는지를 비교하였다.\n\n\n실험의 가정\n실험모형에서 행위자는 가축(돼지, 소), 차량이며 농장위치와 가축 두수를 무작위로 배치하였고, 전체가축 중 무작위로 선택된 한 마리의 감염으로 시작됩니다. 구제역 병원체가 사람의 옷이나 차량바퀴를 통해서도 감염된다는 역학조사에 기초하여, 차량의 이동을 통해서만 병원체가 전파된다고 가정했습니다. 이 연구는 확산유발 인자로 기온과 농장밀도를, 확산저지 인자로 살균소독을 실험하였습니다. 시간단위는 편의상 초로 설정하였습니다.\n\n\n실험1: 축산농장 내 가축의 밀도\n구제역이 삽시간에 확산된 배경에는 밀집사육 방식이 주요한 원인으로 꼽혔답니다. 축산업계에서는 사료의 저장 및 오물관리가 가능한 장소가 제한되며, 험준한 산지지형을 피해서 짓다 보니 밀집사육은 불가피하다고 말합니다.\n첫번째 실험은 농장의 면적에 변화를 주어 집단감염의 속도를 비교합니다. 가상세계에서는 농장의 밀도를 조절하기 위해 동물의 두수는 고정하고 농장 30개는 밀도낮음, 농장 10개는 밀도높음으로 간주하였습니다. 첫 확진농장에서 전체가축이 감염되는 시간은 평균 34초가 소요되었고, 전역적 확산은 농장 밀도낮음 기준 평균 553초, 농장밀도 높음 기준 평균 277초가 소요되었지요. 이처럼 감염률이 비슷해도 농장밀도의 차이에 따라 평균 2배 빠른 속도로 확산된 것입니다.\n\n\n실험2: 기온의 영향\n구제역의 확산은 기온의 영향도 컸었지요. Park et al. (2013)의 연구에 따르면, 기온이 영하로 내려가고 습도가 낮은 겨울철에 바이러스의 전파가 최적상태가 된다고 해요. 더군다나 추운 날씨 속에서 무리한 진단과 방역이 어려웠을 것이므로 바이러스 확산은 걷잡을 수 없이 진행되었을 것으로 추측됩니다. 따라서 이번 실험은 기온이 영하3도, 영하10도 일 때 확산속도의 차이를 모의하였습니다. 농장밀도 낮음 기준으로 모의한 결과, 전역적 확산은 영하5도 일 때 441초, 그리고 영하10도일 때 316초만에 이루어졌습니다.\n\n\n실험3: 살균소독의 효과\n살균소독은 실제로 고속도로IC나 농가주변을 지나는 일반차량까지 거쳐야 했던 분무 형태의 소독이었습니다. 살균소독의 효과는 50%정도로 설정하였습니다 (국가가축방역시스템). 즉, 차량에 바이러스 성분이 붙어있어도 50%의 확률로 제거한다는 것이죠. 살균소독을 시행했을 때와 그렇지 않았을 때를 비교한 결과, 120-160초가 차이가 발생했습니다. 무슨 말이냐 하면, 살균소독은 확산 억제제로서 충분히 기능을 하며 백신이 개발되기 전에 활용할 최적의 카드일 수 있습니다.\n\n\n마무리\n이상 세 가지 실험을 통해 구제역 전역적 확산을 위험인자와 회복인자를 통해서 모의하였습니다. 그런데 실험변수가 독립적이 아니라 상호 영향을 주고받기 때문에 이를 해석할 때 주의가 필요하다. 즉, ‘농장밀도가 구제역 확산에 가장 큰 영향을 주는 변수이다’, 혹은 ’기온이 낮을수록 영향이 더 크다’라는 해석이 아니라, ’농장밀도가 높고 기온이 영하10도 일 때의 확산속도가 2배 더 빨랐다’라는 것이 옳습니다. 이 실험은 실제사례를 단순하지만 명료한 이해를 돕는다는 측면에서 ’예증모형 (Illustrative Model)’에 가깝구요. 그러나 모델 구축단계에서 많은 제약조건이 부여되기 때문에 모형결과에 대한 과대해석은 금물입니다 (Edmonds et al., 2020). 다른 이야기들도 많지만 이야기는 여기서 마칠게요. 혹시 궁금한 점 있으면 주저 말고 메일 혹은 트윗(@hyesop) 남겨주세요!"
+  },
+  {
+    "objectID": "research/TRAPSim/index.html",
+    "href": "research/TRAPSim/index.html",
+    "title": "TRAPSim",
+    "section": "",
+    "text": "This model was a transport-health ABM (TRAPSim) that simulated commuters’ exposure to non-exhaust PM10 emissions to make a preliminary estimate of their health effects. In NetLogo, I applied an A-star algorithm to assign the vehicles’ trajectories to their destinations, and a Local Search algorithm to assign pedestrians mobility patterns. The model also had traffic signals to enforce the vehicles to stop and go, and during their acceleration and deceleration, the vehicles produced more particles to the air. The findings of this study indicated that pedestrians who had longer commute hours and more exposure to ambient particulates have had additional health loss compared to the intra-urban drivers, although the emergence of health risk appeared to drivers when 10 was persistently high for a few days. The outcomes were presented as a full proceeding paper at European Social Simulation Conference 2021 (accepted for Springer publication in 2022). I am expecting to find more collaboration opportunities associated with non-exhaust emission as well as broader traffic simulation approaches."
+  },
+  {
+    "objectID": "talks/french_academy_1901.html",
+    "href": "talks/french_academy_1901.html",
+    "title": "Adventures with Uranium Rays",
+    "section": "",
+    "text": "Abstract here\n\nSlides\nembed html or pdf slides here\n\n\nVideo"
+  },
+  {
+    "objectID": "teaching/index.html",
+    "href": "teaching/index.html",
+    "title": "Advanced Chemistry",
+    "section": "",
+    "text": "Advanced Chemistry\nBlah blah\n\n\n\nAdvanced Physics\nDon’t forget to bring your lab coats"
   }
 ]

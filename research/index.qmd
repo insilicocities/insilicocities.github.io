@@ -1,0 +1,16 @@
+---
+listing:
+  contents: .
+  sort: "date desc"
+  categories: true
+  sort-ui: true
+  filter-ui: [date, title]
+  date-format: "DD MMM YYYY"
+  type: grid
+  page-size: 999
+
+page-layout: full
+title-block-banner: false
+---
+
+# Research Portfolio

@@ -1,60 +1,23 @@
 ---
-title: "Hyesop Shin"
-image: hyesop.jpeg
 about:
   template: trestles
+  image: hyesop.png
   links:
-    - text: LinkedIn
-      url: "https://linkedin.com/in/hyesop"
-    - text: Twitter
-      icon: twitter
-      url: "https://twitter.com/hyesop"
-    #- text: Mastodon
-    #  icon: mastodon
-    #  url: "https://fosstodon.org/@MikeMahoney218"
-    - text: GitHub
-      icon: github
-      url: "https://github.com/dataandcrowd"
-    - text: Email
-      url: "mailto:shinhyesop@gmail.com"
-    #- text: Blog
-    #  url: "blog.html"
-    #- text: CV
-    #  url: "cv.pdf"
-comments: false
-editor_options: 
-  chunk_output_type: console
+    - icon: linkedin
+      text: Linkedin
+      href: https://www.linkedin.com/in/hyesop/
+    - icon: github
+      text: GitHub
+      href: https://github.com/dataandcrowd
+    - icon: envelope
+      text: University Page
+      href: https://profiles.auckland.ac.nz/hyesop-shin
 ---
-::: {.column-page}
 
-## Bio
+## Hyesop Shin
 
-I’m a Lecturer in GIScience at the School of Environment, University of Auckland.
-
-I am a quantitative geographer interested in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM), and open-source research. 
-
-I completed my Ph.D at the University of Cambridge where my project looked at how air pollution and urbanisation can affect pedestrian’s exposure and the health consequences followed by the cumulative exposure using ABM. Soon after, at the University of Glasgow School of Geographical and Earth Sciences, I worked on a project that unraveled the benefits of using crowdsourcing to help improve our understanding of positional services for under-represented groups e.g. gender, age, ethnicity. Then I moved to the Public Health School, where I worked on children's physical activity on the first half of my time and the other half on simulating traffic flow and the impact of low emission zones in Scotland.
-
-On this site I keep a list of [my publications](publications), [presentations](talks), and [models](models), as well as a [technical blog](blog.html).
-
-<p></p>
-
-## Selected Projects
-
-#### Publications
-
-**How simulation techniques can be used to measure population exposure to high levels of PM2.5: A case study of London.** Hyesop Shin, Air Quality News (Paywall for full version), and the short version published in [Royal Geographical Society](https://blog.geographydirections.com/2023/06/22/how-computer-simulation-techniques-can-be-used-to-measure-population-exposure-to-high-levels-of-pm2-5-in-london/)
-
-**Simulating the Glasgow Low Emission Zone**. Presented in the European Social Simulation Conference. *Published version coming soon*
-
-**TRAPSim: An agent-based model to estimate personal exposure to non-exhaust road emissions in central Seoul (2023)** [https://doi.org/10.1016/j.compenvurbsys.2022.101894](https://doi.org/10.1016/j.compenvurbsys.2022.101894)
-
-
-#### R Packages
-
-**[scottishdata](https://dataandcrowd.github.io/scottishdata/)** | Geospatial and Population Data related to Scotland | To arrive in 2024
-
-
-:::
-
-<link rel="me" href="https://fosstodon.org/@MikeMahoney218">
+Lecturer (i.e. Assitant Professor) in GIScience<br>
+School of Environment<br>
+University of Auckland<br>
+Auckland<br>
+New Zealand

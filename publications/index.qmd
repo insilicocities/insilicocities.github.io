@@ -1,0 +1,19 @@
+---
+listing:
+  contents: .
+  template: pubs.ejs
+  sort: "date desc"
+  categories: false
+  sort-ui: [date, title, author]
+  filter-ui: [date, title, author, details]
+  date-format: "YYYY"
+  page-size: 50
+sidebar: false
+page-layout: full
+title-block-banner: false
+---
+
+# Publications
+
+Here is a list of my publications. However, I note that the most up-to-date board would be my [university webpage](https://www.gla.ac.uk/schools/healthwellbeing/staff/hyesopshin/) and [Google Scholar](https://scholar.google.co.uk/citations?user=VWTK1kAAAAAJ&hl=en).
+
