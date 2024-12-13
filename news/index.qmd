@@ -2,8 +2,11 @@
 
 
 ## 2024
+* Dec 12th: "Diagnosing Spatial and Temporal Biases of OSM Contributors: Identifying Differences Between Gender and Age from an Online Survey" is accepted to the *Annals of the American Association of Geographers*!
 * Dec 2nd: Working with two Summer Research Interns on 1) Creating a Walkability Index for Primary School Children in NZ, and 2) Creating a Web Dashboard that will run Public Transport status
 * Nov 11th: Appointed as a Early Career Editorial Board in Health and Place Journal for two years! [URL](https://www.sciencedirect.com/journal/health-and-place/about/editorial-board)
+* Sep 21st: Navigating the Challenges of Spatially and Temporally Poor Data in Agent-based Models: Exploring Air Pollution Generation and Population Movement" has been accepted for publication at *SESMO*. 
+* August 6th: Did the Implementation of Low Emission Zone in Glasgow Change the Traffic Flow and Air Quality?’ to the journal *Findings*.
 * Apr 3rd: Started a new job as a lecturer in GIScience at the University of Auckland [profile](https://profiles.auckland.ac.nz/hyesop-shin)
 * Mar 31st: Informed a leave date for the MRC/CSO Social Public Health Sciences Unit, University of Glasgow
 * Feb 29th-Mar 1st: Exascale agent-based modelling workshop [https://exascale.hutton.ac.uk/hpc-abm](https://exascale.hutton.ac.uk/hpc-abm)
