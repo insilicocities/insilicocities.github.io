@@ -1,8 +1,8 @@
 [
   {
-    "listing": "/talks/index.html",
+    "listing": "/blog/index.html",
     "items": [
-      "/talks/french_academy_1901.html"
+      "/blog/TestBlog/radioactivity.html"
     ]
   },
   {
@@ -14,15 +14,9 @@
     ]
   },
   {
-    "listing": "/publications/index.html",
+    "listing": "/talks/index.html",
     "items": [
-      "/publications/uranium.html"
-    ]
-  },
-  {
-    "listing": "/blog/index.html",
-    "items": [
-      "/blog/TestBlog/radioactivity.html"
+      "/talks/french_academy_1901.html"
     ]
   }
 ]
