@@ -8,6 +8,8 @@
   {
     "listing": "/research/index.html",
     "items": [
+      "/research/Congestion/index.html",
+      "/research/GlasgowLEZ/index.html",
       "/research/TRAPSim/index.html",
       "/research/SeoulHealthSim/index.html",
       "/research/FMD/index.html"

@@ -1,0 +1,35 @@
+---
+title: "Glasgow Low Emission Zone"
+subtitle: "Are Low Emission Zones Impactful for Air Quality and Human Health?"
+excerpt: 
+date: "2025-01-31"
+author: "Hyesop Shin"
+featured: true
+draft: false
+tags:
+- Agent-based Modelling
+- Low Emission Zone
+categories:
+- Agent-based Modelling
+- Low Emission Zone
+# layout options: single or single-sidebar
+layout: single
+links:
+- icon: github
+  icon_pack: fab
+  name: Code
+  url: 
+---
+
+
+Agent-based traffic simulation to examine how Low Emission Zones are currently working in major cities around the world. Glasgow, one of the most recent cities to implement an LEZ scheme, was selected for our study. This research aims to develop a comprehensive agent-based traffic model (ABTM) to simulate traffic flow and emissions within Glasgow city centre, taking into account the recent implementation of the LEZ. Using the SUMO (Simulation of Urban Mobility) platform, we will create a detailed representation of the city's traffic dynamics and associated emissions. This model will incorporate real-time data on vehicle movements, air quality measurements and other relevant parameters to provide an accurate assessment of the impact of the LEZ.
+This two-year project will look at key issues including the current state of traffic flow and pollution in Glasgow, the effectiveness of the Low Emission Zone in reducing pollution, and the possible effects of extreme scenarios like a vehicle-free city centre. 
+Using ABTM, we plan to simulate different policy interventions and their effects on urban mobility and air quality. The results will provide valuable insights for policy makers to refine LEZ strategies and explore innovative solutions to improve air quality and traffic management in Glasgow and potentially expand the idea to major cities such as Auckland or Christchurch.
+
+![](sumo.gif)
+![](gama.gif)
+
+
+[Presentation at Multi-Agent-Based Simulation 2024](https://docs.google.com/presentation/d/1nNYSR7SBckCsLyvqIYOxZ5uDy4nXhh_ZgpL6zgWMqSo/edit?usp=sharing)
+[Conference Proceedings](https://link.springer.com/chapter/10.1007/978-3-031-88017-9_3)
+
