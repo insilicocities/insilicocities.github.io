@@ -1,6 +1,8 @@
 # News and Updates
 ## 2025
-* November 5th/19th: the [Congestion Pricing] project wraps up the 1st year job. Great success on the update, everyone!
+* Dec 1st: Stephen Chen (BSc Compsci) and Hayden Burns (BSc GISci) joins the team as summer interns! Stephen will learn complexity science and an agent-based modelling, and will later on replicate the Tillydrone model of Aberdeen. Hayden will be involved in the Participatory mapping in public waste bins, where he will do some academic reading but also on the Shiny dashboard development. Looking forward to this 10-week challenge, folks!
+* Nov 25th: 'Environments for child health' team (led by Prof Melody Smith) won The Auckland Medical Research Foundation at the amount of NZD 200,000 for the duration of 2026-2028, woohoo!
+* Nov 5th/19th: the [Congestion Pricing] project wraps up the 1st year job. Great success on the update, everyone!
 * Oct 17th: Secured NZD 40,000 for the project 'Will congestion pricing affect your decision to drive? Commuter behaviour and equity under congestion pricing' for the period 2026–27.
 * Oct 15th: Rose Martin joined the group as the Global City Review of the Congestion Pricing project until the end of the year!
 * Oct 1st: Richard Beauchamp joined the group as a research assistant working on geospatial analysis for the Congestion Pricing project until the end of the year!

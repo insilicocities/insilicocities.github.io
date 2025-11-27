@@ -21,3 +21,22 @@ School of Environment<br>
 University of Auckland<br>
 Auckland<br>
 New Zealand
+
+## Kia ora!
+
+Kia ora! (Hello and good health)
+
+I’m a Lecturer in GIScience at the School of Environment, University of Auckland (Māori name: Waipapa Taumata Rau).
+
+I am a quantitative geographer (proud!) with interests in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM) and open source research. 
+For details, please visit [here](https://dataandcrowd.rbind.io/about/).
+
+
+## Publications
+
+Please take a look at my [university webpage](https://profiles.auckland.ac.nz/hyesop-shin) and [Google Scholar](https://scholar.google.co.uk/citations?user=VWTK1kAAAAAJ&hl=en) for the most up-to-date outcome.
+
+
+
+![](teamlogo.png){width=20%}
+

@@ -6,23 +6,23 @@ project:
     - "*.Rmd"
 
 website:
-  title: "Hyesop Shin"
+  title: "The MOBI (Mobility, Behaviour and Interaction) Lab"
   site-url: "https://dataandcrowd.rbind.io"
   navbar:
     background: "#536878"
     left:
       - href: news/index.qmd
         text: News
-      - href: publications/index.qmd
-        text: Publications
+      - href: opportunities/index.qmd
+        text: Opportunities
       - href: research/index.qmd
         text: Research
       - href: talks/index.qmd
         text: Talks
-      - href: teaching/index.qmd
-        text: Teaching
-      - href: blog/index.qmd
-        text: Blog
+      #- href: teaching/index.qmd
+      #  text: Teaching
+      #- href: blog/index.qmd
+      #  text: Blog
       - href: about/index.qmd
         text: About
   page-footer:
