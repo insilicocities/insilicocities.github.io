@@ -1,4 +1,9 @@
 # News and Updates
+## 2026
+* Feb 17-19th: Hayden and Stephen have done a massive job to finish their summer internship. A [Shiny dashboard](https://h327-uni.github.io/shiny_park/), and a NetLogo model (*to be published around May 2026*) was a banger, well done both of you!
+* Jan 28th: Hyesop and collaborators were busy publishing contents on Auckland's upcoming congestion pricing scheme - what is the current state about weekly congestion happening around the CBD. Take a look at the blog page for more details, or just google "hyesop shin congestion" - More to come!
+
+
 ## 2025
 * Dec 1st: Stephen Chen (BSc Compsci) and Hayden Burns (BSc GISci) joins the team as summer interns! Stephen will learn complexity science and an agent-based modelling, and will later on replicate the Tillydrone model of Aberdeen. Hayden will be involved in the Participatory mapping in public waste bins, where he will do some academic reading but also on the Shiny dashboard development. Looking forward to this 10-week challenge, folks!
 * Nov 25th: 'Environments for child health' team (led by Prof Melody Smith) won The Auckland Medical Research Foundation at the amount of NZD 200,000 for the duration of 2026-2028, woohoo!

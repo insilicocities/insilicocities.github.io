@@ -1,0 +1,23 @@
+---
+date: "2026-02-03"
+title: "News on Congestion"
+categories:
+  - congestion
+  - geospatial
+  - Hyesop
+image: congestion.jpg
+---
+
+Been busy being on the media lately on Congestion!
+
+Research highlighting the importance of having adequate public transport alternatives in place before implementing congestion charges, which has resonated with media interest in Auckland’s transport challenges.
+
+University news page: https://www.auckland.ac.nz/en/news/2026/01/28/hyesop-shin-traffic-congestion-charges-auckland-computer-modelling.html
+Radio interview: RNZ Morning Report – https://www.rnz.co.nz/national/programmes/morningreport/audio/2019020832/researcher-says-congestion-charge-plan-could-backfire
+
+
+News articles:
+
+* [One News – Auckland congestion charge useful – if alternatives exist, expert says](https://www.1news.co.nz/2026/01/23/auckland-congestion-charge-useful-if-alternatives-exist-expert-says/)
+* [The Post – Congestion charges could help Auckland — but only if alternatives exist](https://content.isentia.io/?url=https://www.thepost.co.nz/nz-news/360935894/congestion-charges-could-help-auckland-only-if-alternatives-exist&key=edcb383bde823fbdfa525836c0fbd1ad&ver=1&mid=1298040596)
+* [RNZ – Congestion charges could help Auckland – but only if alternatives exist](https://www.rnz.co.nz/news/national/584851/congestion-charges-could-help-auckland-but-only-if-alternatives-exist)

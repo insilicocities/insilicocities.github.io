@@ -5,7 +5,35 @@ format: html
 
 # Opportunities
 
-## Geospatial RA (Feb 2026-)
+## RA job (casual): Geospatial Origin-Destination Analysis (Post-Simulation)
+
+**Funding source:** NZPA Industry Collaboration Funding
+
+This position offers the opportunity to examine daily congestion patterns across Auckland using geospatial origin-destination analysis. The successful candidate will work with industry partners and gain valuable experience in applied transport research.
+
+### About the role
+You will analyse how various locations across Auckland experience congestion on a daily basis, working with simulation outputs and real-world data. This role provides excellent exposure to both academic research and industry practice in transport planning.
+
+### Who we're looking for
+We seek a candidate with strong Python programming skills and prior experience in traffic-related analysis. Relevant experience includes, but is not limited to:
+
+* Congestion analysis (V/C ratio or travel time index)
+* Origin-destination (OD) analysis
+* Geospatial data processing and visualisation
+
+### Contract details
+* **Type:** Casual contract
+* **Hours:** 60 hours initially but could be extended
+* **Start date:** April 2026
+* **Location:** University of Auckland
+
+### How to apply
+For enquiries or to express interest, please contact Dr Hyesop Shin at hyesop.shin@auckland.ac.nz
+
+---
+
+
+## Geospatial RA job for transport analysis (Feb 2026-)
 
 This role supports a project that examines congestion and transport scenarios through spatial data processing, mapping, and analytical workflows. It suits someone who enjoys working with spatial datasets, building reproducible pipelines, and helping translate geospatial evidence into clear insights.
 
@@ -14,7 +42,7 @@ For more, please read the details below and contact me.
 <details>
 
 ### Role purpose
-The assistant will handle geospatial data preparation, cleaning, transformation, and visualisation to support simulation and policy analysis. This includes organising multiple datasets, ensuring consistent projections, and producing maps and spatial summaries that feed directly into scenario evaluation.
+The assistant will handle geospatial data preparation, cleaning, transformation, and visualisation to support simulation and policy analysis. This includes organising multiple datasets, ensuring consistent projections, and producing maps and geospatial summaries that feed directly into scenario evaluation.
 
 ### Key tasks
 - Import, clean, and harmonise spatial datasets from various sources.  
@@ -53,6 +81,9 @@ February 2026 as soon as mutually agreed and will continue through the semester 
 ---
 
 ## Research Assistant: Agent-Based Modeller (Game Theory and Transport Simulation)
+
+<p style="color: #0000FF;">In contact with student</p>
+
 
 This position supports a research programme that integrates game theory and agent-based modelling to understand how travellers adjust their behaviour under different congestion or tolling scenarios. The role is designed for a **current University of Auckland student**, ideally at **Honours or Masters level**, who will work on this project throughout the academic year. Exceptional senior undergraduates may enquire.
 

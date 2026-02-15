@@ -17,16 +17,16 @@ website:
         text: Opportunities
       - href: research/index.qmd
         text: Research
-      - href: talks/index.qmd
-        text: Talks
+      #- href: talks/index.qmd
+      #  text: Talks
       #- href: teaching/index.qmd
       #  text: Teaching
-      #- href: blog/index.qmd
-      #  text: Blog
+      - href: blog/index.qmd
+        text: Blog
       - href: about/index.qmd
         text: About
   page-footer:
-    left: "Copyright 2025, Hyesop Shin"
+    left: "Copyright 2026, Hyesop Shin"
     right:
       - icon: github
         href: https://github.com/dataandcrowd
