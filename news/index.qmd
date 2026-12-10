@@ -1,7 +1,14 @@
 # News and Updates
 ## 2026
-* Feb 17-19th: Hayden and Stephen have done a massive job to finish their summer internship. A [Shiny dashboard](https://h327-uni.github.io/shiny_park/), and a NetLogo model (*to be published around May 2026*) was a banger, well done both of you!
+* Nov 23th: The team has obtained a new grant from the University of Auckland Global Research Engagement Fund (GREF). Simulating Equitable Mobility: A Zurich and Auckland Partnership on Transport Policy and Health. Hyesop will travel to Zurich and elsewhere in Europe to strengthen existing collaboration and creating new collaborations to develop a Horizon Europe funding. 
+* Nov 18th: Hyesop received a news that he got promoted to a Senior Lecturer effective 1st Feb 2027!
+* Nov 16th: Hinami submitted her honours work - fingers crossed!
+* Aug 30th - Sep 4th: Hyesop visited UCL CASA, St Andrews, and Glasgow Uni to share and present the current work on congestion pricing, as well as linking connections
+* Aug 25th: Hyesop presented the work at the Social Simulation Conference 2026 at Durham. This work was grounded by Stephen's summer project 
+* Mar 1st: We welcome Hinami Nishi as an honour's student. She will be focusing on public transport inequality problems in Auckland (funded by the Faculty Research grant)
+* Feb 17-19th: Hayden and Stephen have done a massive job to finish their summer internship. A [Shiny dashboard](https://h327-uni.github.io/shiny_park/), and a NetLogo model (https://github.com/dataandcrowd/SSC2026) was a banger, well done both of you!
 * Jan 28th: Hyesop and collaborators were busy publishing contents on Auckland's upcoming congestion pricing scheme - what is the current state about weekly congestion happening around the CBD. Take a look at the blog page for more details, or just google "hyesop shin congestion" - More to come!
+* Jan 1st: We kick off with the first year of Faculty Research project on "Will congestion pricing affect your decision to drive?: Commuter Behaviour and Equity under Congestion Pricing"
 
 
 ## 2025

@@ -5,6 +5,10 @@ format: html
 
 # Opportunities
 
+We don't have an RA position at the moment. But we will post something here if we have a new opportunity around the new semester!
+
+<!--
+
 ## RA job (casual): Geospatial Origin-Destination Analysis (Post-Simulation)
 
 **Funding source:** NZPA Industry Collaboration Funding
@@ -123,4 +127,4 @@ Work begins around **April 2026** and continues across the academic year until t
 
 </details>
 
-
+-->

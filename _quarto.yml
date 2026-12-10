@@ -26,7 +26,7 @@ website:
       - href: about/index.qmd
         text: About
   page-footer:
-    left: "Copyright 2026, Hyesop Shin"
+    left: "Copyright 2027, Hyesop Shin"
     right:
       - icon: github
         href: https://github.com/dataandcrowd
