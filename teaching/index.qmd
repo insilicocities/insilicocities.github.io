@@ -1,23 +1,31 @@
-# ENV 103
-I teach spatial analysis and digital world for the upcoming Semester 2025 S1/S2.
+# Undergraudate courses
+
+## ENV 103
+I teach the Digital world for the upcoming Semester 2027 S1. I teach the first part of the course on cartographic design, history and data used in geospatial analyses.
 
 * * *
 
-# GISCI 242
-This is the introduction to GIS course I will co-teach during Semester 2025 S1.
-
-* * *
-
-# GISCI 343
-This course asks students to learn GIS through coding.
-The course mainly teaches the basics of `pandas` and `geopandas`, with many different applications such as drawing maps, pivoting the results by different spatial aggregations to even managing databases using `Duck DB` (my colleague covers DBs tho!).
+## GISCI 343
+This course asks students to learn GIS through coding. The course mainly teaches GISci in threefold: 1) the basics of `pandas` and `geopandas`, with many different applications such as data vis, 2) how to build standalone dashboards with Shiny, and 3) creating your own Python Module. Despite the heavy influx of AI, we still believe that understanding the backbone of programming is crucial to conduct projects.
 
 
+* * * 
 
-# TFCENV
+## TFCENV
 The TFC (Tertiary Foundation Course) for prospective ENV (Environment) students is a course on which students who have not completed their National Certificate of Educational Achievement (NCEA) Level 3 (equivalent to A-levels in England) can study. 
 It is known as the 13th year of secondary school.
 From this course I teach the basics of GIScience to show the use case of cartography, the concepts of geomatics and the applications using such GIS tools in the real world.
+
+---
+
+# Postgraudate courses
+
+
+## ENVSCI 704
+Environmental modelling - particularly how agent-based models are applied to solve real-world problems
+
+## GEOG 762: Special Course
+We are opening a new seminar discussing ways in which greenspaces and health can be measured and understood. Unlike many one-way lecture courses, this will be a seminar where one student will present the weekly assigned paper and the other students have to comment and discuss the same paper. The labs will teach how to read greens through AI-augmented apps, and using EEGs.
 
 
 

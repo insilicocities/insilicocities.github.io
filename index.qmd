@@ -1,42 +1,56 @@
 ---
-about:
-  template: trestles
-  image: hyesop.png
-  links:
-    - icon: linkedin
-      text: Linkedin
-      href: https://www.linkedin.com/in/hyesop/
-    - icon: github
-      text: GitHub
-      href: https://github.com/dataandcrowd
-    - icon: envelope
-      text: University Page
-      href: https://profiles.auckland.ac.nz/hyesop-shin
+toc: false
 ---
 
-## Hyesop Shin
+![](lab-logo.svg){width=140px fig-alt="In Silico Cities Lab logo"}
 
-Lecturer (i.e. Assitant Professor) in GIScience<br>
-School of Environment<br>
-University of Auckland<br>
-Auckland<br>
-New Zealand
+![Photo credit: Haiyu](commuters.jpg){fig-alt="Commuters riding the escalators up to Queen Street in an Auckland city-centre train station"}
 
-## Kia ora!
+## Kia ora, welcome to the In Silico Cities Lab
 
-Kia ora! (Hello and good health)
+We are a research group in the School of Environment at Waipapa Taumata Rau, University of Auckland.
 
-I’m a Lecturer in GIScience at the School of Environment, University of Auckland (Māori name: Waipapa Taumata Rau).
+Why "in silico"? Scientists test ideas *in vivo* (in living things) or *in vitro* (in the lab). We test ours *in silico*: inside the computer. We build virtual cities filled with virtual people, who commute, get stuck in traffic, breathe the air and change their plans. This lets us try out policies such as a congestion charge or a Low Emission Zone safely and cheaply before they reach real streets and real lives.
 
-I am a quantitative geographer (proud!) with interests in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM) and open source research. 
-For details, please visit [here](https://dataandcrowd.rbind.io/about/).
+Our work brings together GIScience, transport, air quality and health. More recently we have used LLM-powered agents, virtual residents who can explain why they make the choices they do.
 
+## Current projects
+
+- [Congestion pricing in Auckland](research/CUPUM2027/index.qmd): simulating how commuters respond to a city-centre charge (CUPUM 2027)
+- [Low Emission Zones](research/GlasgowLEZ/index.qmd): traffic and emissions modelling for Glasgow city centre
+- Simulating Equitable Mobility: a Zurich and Auckland partnership on transport policy and health
+
+See all our work on the [Research](research/index.qmd) page.
+
+## PI
+
+**Dr Hyesop Shin**, Lecturer (i.e. Assistant Professor) in GIScience, School of Environment, University of Auckland.
+
+A quantitative geographer (proud!) with interests in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM) and open source research. More [about Hyesop](about/index.qmd).
+
+## Current Students
+
+- Jeff He (incoming Honours in the School of Environment)
+- Haiyu Dongfang (PhD Student in the School of Nursing)
+- Jeffrey Ma (School of Nursing)
+- Manxiu Qiu (PhD Student in the School of Urban Planning)
+
+## Past Students
+
+- Hinami Nishi (Honours in Geography)
+- Stephen Chen (Summer Intern)
+- Hayden Burns (Summer Intern)
+- Ethan Wang (Summer Intern)
+- Salustiano Rodriguez Ferrere (Summer Intern)
 
 ## Publications
 
-Please take a look at my [university webpage](https://profiles.auckland.ac.nz/hyesop-shin) and [Google Scholar](https://scholar.google.co.uk/citations?user=VWTK1kAAAAAJ&hl=en) for the most up-to-date outcome.
+Please take a look at the [university webpage](https://profiles.auckland.ac.nz/hyesop-shin) and [Google Scholar](https://scholar.google.co.uk/citations?user=VWTK1kAAAAAJ&hl=en) for the most up-to-date outcomes.
 
+---
 
-
-![](teamlogo.png){width=20%}
-
+::: {.text-center .lab-links}
+<a class="btn btn-outline-secondary btn-sm m-1" href="https://www.linkedin.com/in/hyesop/"><i class="bi bi-linkedin"></i> LinkedIn</a>
+<a class="btn btn-outline-secondary btn-sm m-1" href="https://github.com/dataandcrowd"><i class="bi bi-github"></i> GitHub</a>
+<a class="btn btn-outline-secondary btn-sm m-1" href="https://profiles.auckland.ac.nz/hyesop-shin"><i class="bi bi-envelope"></i> University Page</a>
+:::

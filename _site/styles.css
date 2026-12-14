@@ -310,3 +310,14 @@ div.quarto-about-trestles .about-entity .about-link:hover {
 #mlb2-4240669.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody, #mlb2-4240669.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody {
   padding: 0px !important;
 }
+
+/* Main page link buttons */
+.lab-links .btn {
+  color: #536878;
+  border-color: #536878;
+  text-transform: none;
+}
+.lab-links .btn:hover {
+  color: #ffffff;
+  background-color: #536878;
+}

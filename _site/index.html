@@ -2,23 +2,17 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.7.32">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>The MOBI (Mobility, Behaviour and Interaction) Lab</title>
+<title>In Silico Cities Lab</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -36,15 +30,17 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./logo-mark.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-64baa8046c240c970bb4d36c612a2eb8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-ea9cef82a9858e30c5c6a510e587291c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -73,17 +69,14 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <link href="https://fonts.googleapis.com/css?family=Fira+Sans|Merriweather" rel="stylesheet">
-
 <script src="https://kit.fontawesome.com/0fba9333d8.js" crossorigin="anonymous"></script>
-
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-
 
 
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed fullcontent quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -91,7 +84,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">The MOBI (Mobility, Behaviour and Interaction) Lab</span>
+    <span class="navbar-title">In Silico Cities Lab</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -131,61 +124,80 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-  <ul>
-  <li><a href="#hyesop-shin" id="toc-hyesop-shin" class="nav-link active" data-scroll-target="#hyesop-shin">Hyesop Shin</a></li>
-  <li><a href="#kia-ora" id="toc-kia-ora" class="nav-link" data-scroll-target="#kia-ora">Kia ora!</a></li>
-  <li><a href="#publications" id="toc-publications" class="nav-link" data-scroll-target="#publications">Publications</a></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
-<div class="quarto-about-trestles">
-  <div class="about-entity">
-    <img src="hyesop.png" class="about-image
-  rounded " style="width: 20em;">
-<header id="title-block-header" class="quarto-title-block"></header>
-    <div class="about-links">
-  <a href="https://www.linkedin.com/in/hyesop/" class="about-link" rel="" target="">
-    <i class="bi bi-linkedin"></i>
-     <span class="about-link-text">Linkedin</span>
-  </a>
-  <a href="https://github.com/dataandcrowd" class="about-link" rel="" target="">
-    <i class="bi bi-github"></i>
-     <span class="about-link-text">GitHub</span>
-  </a>
-  <a href="https://profiles.auckland.ac.nz/hyesop-shin" class="about-link" rel="" target="">
-    <i class="bi bi-envelope"></i>
-     <span class="about-link-text">University Page</span>
-  </a>
-</div>
-  </div>
-  <div class="about-contents"><main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
 
-<section id="hyesop-shin" class="level2">
-<h2 data-anchor-id="hyesop-shin">Hyesop Shin</h2>
-<p>Lecturer (i.e.&nbsp;Assitant Professor) in GIScience<br> School of Environment<br> University of Auckland<br> Auckland<br> New Zealand</p>
+
+
+
+<p><img src="lab-logo.svg" class="img-fluid" alt="In Silico Cities Lab logo" width="140"></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="commuters.jpg" class="img-fluid figure-img" alt="Commuters riding the escalators up to Queen Street in an Auckland city-centre train station"></p>
+<figcaption>Photo credit: Haiyu</figcaption>
+</figure>
+</div>
+<section id="kia-ora-welcome-to-the-in-silico-cities-lab" class="level2">
+<h2 class="anchored" data-anchor-id="kia-ora-welcome-to-the-in-silico-cities-lab">Kia ora, welcome to the In Silico Cities Lab</h2>
+<p>We are a research group in the School of Environment at Waipapa Taumata Rau, University of Auckland.</p>
+<p>Why “in silico”? Scientists test ideas <em>in vivo</em> (in living things) or <em>in vitro</em> (in the lab). We test ours <em>in silico</em>: inside the computer. We build virtual cities filled with virtual people, who commute, get stuck in traffic, breathe the air and change their plans. This lets us try out policies such as a congestion charge or a Low Emission Zone safely and cheaply before they reach real streets and real lives.</p>
+<p>Our work brings together GIScience, transport, air quality and health. More recently we have used LLM-powered agents, virtual residents who can explain why they make the choices they do.</p>
 </section>
-<section id="kia-ora" class="level2">
-<h2 data-anchor-id="kia-ora">Kia ora!</h2>
-<p>Kia ora! (Hello and good health)</p>
-<p>I’m a Lecturer in GIScience at the School of Environment, University of Auckland (Māori name: Waipapa Taumata Rau).</p>
-<p>I am a quantitative geographer (proud!) with interests in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM) and open source research. For details, please visit <a href="https://dataandcrowd.rbind.io/about/">here</a>.</p>
+<section id="current-projects" class="level2">
+<h2 class="anchored" data-anchor-id="current-projects">Current projects</h2>
+<ul>
+<li><a href="./research/CUPUM2027/index.html">Congestion pricing in Auckland</a>: simulating how commuters respond to a city-centre charge (CUPUM 2027)</li>
+<li><a href="./research/GlasgowLEZ/index.html">Low Emission Zones</a>: traffic and emissions modelling for Glasgow city centre</li>
+<li>Simulating Equitable Mobility: a Zurich and Auckland partnership on transport policy and health</li>
+</ul>
+<p>See all our work on the <a href="./research/index.html">Research</a> page.</p>
+</section>
+<section id="pi" class="level2">
+<h2 class="anchored" data-anchor-id="pi">PI</h2>
+<p><strong>Dr Hyesop Shin</strong>, Lecturer (i.e.&nbsp;Assistant Professor) in GIScience, School of Environment, University of Auckland.</p>
+<p>A quantitative geographer (proud!) with interests in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM) and open source research. More <a href="./about/index.html">about Hyesop</a>.</p>
+</section>
+<section id="current-students" class="level2">
+<h2 class="anchored" data-anchor-id="current-students">Current Students</h2>
+<ul>
+<li>Jeff He (incoming Honours in the School of Environment)</li>
+<li>Haiyu Dongfang (PhD Student in the School of Nursing)</li>
+<li>Jeffrey Ma (School of Nursing)</li>
+<li>Manxiu Qiu (PhD Student in the School of Urban Planning)</li>
+</ul>
+</section>
+<section id="past-students" class="level2">
+<h2 class="anchored" data-anchor-id="past-students">Past Students</h2>
+<ul>
+<li>Hinami Nishi (Honours in Geography)</li>
+<li>Stephen Chen (Summer Intern)</li>
+<li>Hayden Burns (Summer Intern)</li>
+<li>Ethan Wang (Summer Intern)</li>
+<li>Salustiano Rodriguez Ferrere (Summer Intern)</li>
+</ul>
 </section>
 <section id="publications" class="level2">
-<h2 data-anchor-id="publications">Publications</h2>
-<p>Please take a look at my <a href="https://profiles.auckland.ac.nz/hyesop-shin">university webpage</a> and <a href="https://scholar.google.co.uk/citations?user=VWTK1kAAAAAJ&amp;hl=en">Google Scholar</a> for the most up-to-date outcome.</p>
-<p><img src="teamlogo.png" class="img-fluid" style="width:20.0%"></p>
+<h2 class="anchored" data-anchor-id="publications">Publications</h2>
+<p>Please take a look at the <a href="https://profiles.auckland.ac.nz/hyesop-shin">university webpage</a> and <a href="https://scholar.google.co.uk/citations?user=VWTK1kAAAAAJ&amp;hl=en">Google Scholar</a> for the most up-to-date outcomes.</p>
+<hr>
+<div class="text-center lab-links">
+<p><a class="btn btn-outline-secondary btn-sm m-1" href="https://www.linkedin.com/in/hyesop/"><i class="bi bi-linkedin"></i> LinkedIn</a> <a class="btn btn-outline-secondary btn-sm m-1" href="https://github.com/dataandcrowd"><i class="bi bi-github"></i> GitHub</a> <a class="btn btn-outline-secondary btn-sm m-1" href="https://profiles.auckland.ac.nz/hyesop-shin"><i class="bi bi-envelope"></i> University Page</a></p>
+</div>
 
 
 </section>
-</main></div>
-</div>
- <!-- /main -->
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
@@ -228,14 +240,13 @@ ul.task-list li input[type="checkbox"] {
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-      const outerScaffold = trigger.parentElement.cloneNode(true);
-      const codeEl = outerScaffold.querySelector('code');
-      for (const childEl of codeEl.children) {
-        if (isCodeAnnotation(childEl)) {
-          childEl.remove();
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
         }
-      }
-      return codeEl.innerText;
+        return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

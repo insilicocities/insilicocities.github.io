@@ -1,0 +1,35 @@
+---
+title: "Cordon-Lite: LLM Agents in Traffic ABM"
+subtitle: "Where should an LLM sit in a traffic agent-based model? A 'cognitive clock' for drivers facing a congestion charge in Auckland"
+excerpt: 
+date: "2026-10-31"
+author: "Hyesop Shin"
+featured: true
+draft: false
+tags:
+- Agent-based Modelling
+- Large Language Models
+- Congestion Pricing
+- Python
+- NetLogo
+categories:
+- Agent-based Modelling
+- LLM
+- Congestion Pricing
+image: study_area.png
+# layout options: single or single-sidebar
+layout: single
+links:
+- icon: github
+  icon_pack: fab
+  name: Code
+  url: https://github.com/dataandcrowd/CUPUM2027
+---
+
+![Study area: Auckland city-centre cordon and its 23 gates](study_area.png)
+
+This project, prepared with Milad Malekzadeh as a book chapter for CUPUM 2027 (Sydney), asks where a large language model (LLM) should sit in a traffic agent-based model. In Cordon-Lite, commuters usually follow a standing plan out of habit. A "cognitive clock" wakes a decider only when something meaningful happens, such as a new time-of-use charge or a public transport disruption. The decider is either a rule-based random-utility choice over a generalised cost or an LLM, and every decision is logged with its reason.
+
+The model covers the Auckland city-centre cordon in the morning peak. It simulates 950 commuters whose origins come from the 2023 Census travel-to-work data, over 30 repeated weekdays on congested roads with motorway flow breakdown and queues at the cordon gates. Each morning a commuter chooses to drive (at a departure time they pick), take public transport or work from home. We compare the rule-based and LLM deciders on the aggregate response at the cordon, who adapts, how interpretable the decisions are and how many decider calls are needed. The cognitive clock cut the number of decider calls by almost five times compared with asking the decider every day.
+
+[Interactive website (AKL Cordon)](https://dataandcrowd.github.io/CUPUM2027/): explore the model, replay simulated mornings on a map and run the simulation in your browser.

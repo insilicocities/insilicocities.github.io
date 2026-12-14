@@ -2,9 +2,44 @@
   {
     "objectID": "teaching/index.html",
     "href": "teaching/index.html",
-    "title": "ENV 103",
+    "title": "Undergraudate courses",
     "section": "",
-    "text": "ENV 103\nI teach spatial analysis and digital world for the upcoming Semester 2025 S1/S2.\n\n\n\nGISCI 242\nThis is the introduction to GIS course I will co-teach during Semester 2025 S1.\n\n\n\nGISCI 343\nThis course asks students to learn GIS through coding. The course mainly teaches the basics of pandas and geopandas, with many different applications such as drawing maps, pivoting the results by different spatial aggregations to even managing databases using Duck DB (my colleague covers DBs tho!).\n\n\nTFCENV\nThe TFC (Tertiary Foundation Course) for prospective ENV (Environment) students is a course on which students who have not completed their National Certificate of Educational Achievement (NCEA) Level 3 (equivalent to A-levels in England) can study. It is known as the 13th year of secondary school. From this course I teach the basics of GIScience to show the use case of cartography, the concepts of geomatics and the applications using such GIS tools in the real world."
+    "text": "I teach the Digital world for the upcoming Semester 2027 S1. I teach the first part of the course on cartographic design, history and data used in geospatial analyses.\n\n\n\n\nThis course asks students to learn GIS through coding. The course mainly teaches GISci in threefold: 1) the basics of pandas and geopandas, with many different applications such as data vis, 2) how to build standalone dashboards with Shiny, and 3) creating your own Python Module. Despite the heavy influx of AI, we still believe that understanding the backbone of programming is crucial to conduct projects.\n\n\n\n\nThe TFC (Tertiary Foundation Course) for prospective ENV (Environment) students is a course on which students who have not completed their National Certificate of Educational Achievement (NCEA) Level 3 (equivalent to A-levels in England) can study. It is known as the 13th year of secondary school. From this course I teach the basics of GIScience to show the use case of cartography, the concepts of geomatics and the applications using such GIS tools in the real world."
+  },
+  {
+    "objectID": "teaching/index.html#env-103",
+    "href": "teaching/index.html#env-103",
+    "title": "Undergraudate courses",
+    "section": "",
+    "text": "I teach the Digital world for the upcoming Semester 2027 S1. I teach the first part of the course on cartographic design, history and data used in geospatial analyses."
+  },
+  {
+    "objectID": "teaching/index.html#gisci-343",
+    "href": "teaching/index.html#gisci-343",
+    "title": "Undergraudate courses",
+    "section": "",
+    "text": "This course asks students to learn GIS through coding. The course mainly teaches GISci in threefold: 1) the basics of pandas and geopandas, with many different applications such as data vis, 2) how to build standalone dashboards with Shiny, and 3) creating your own Python Module. Despite the heavy influx of AI, we still believe that understanding the backbone of programming is crucial to conduct projects."
+  },
+  {
+    "objectID": "teaching/index.html#tfcenv",
+    "href": "teaching/index.html#tfcenv",
+    "title": "Undergraudate courses",
+    "section": "",
+    "text": "The TFC (Tertiary Foundation Course) for prospective ENV (Environment) students is a course on which students who have not completed their National Certificate of Educational Achievement (NCEA) Level 3 (equivalent to A-levels in England) can study. It is known as the 13th year of secondary school. From this course I teach the basics of GIScience to show the use case of cartography, the concepts of geomatics and the applications using such GIS tools in the real world."
+  },
+  {
+    "objectID": "teaching/index.html#envsci-704",
+    "href": "teaching/index.html#envsci-704",
+    "title": "Undergraudate courses",
+    "section": "ENVSCI 704",
+    "text": "ENVSCI 704\nEnvironmental modelling - particularly how agent-based models are applied to solve real-world problems"
+  },
+  {
+    "objectID": "teaching/index.html#geog-762-special-course",
+    "href": "teaching/index.html#geog-762-special-course",
+    "title": "Undergraudate courses",
+    "section": "GEOG 762: Special Course",
+    "text": "GEOG 762: Special Course\nWe are opening a new seminar discussing ways in which greenspaces and health can be measured and understood. Unlike many one-way lecture courses, this will be a seminar where one student will present the weekly assigned paper and the other students have to comment and discuss the same paper. The labs will teach how to read greens through AI-augmented apps, and using EEGs."
   },
   {
     "objectID": "talks/french_academy_1901.html",
@@ -33,6 +68,76 @@
     "title": "Auckland’s Congestion Pricing",
     "section": "",
     "text": "Auckland has the highest traffic volume in New Zealand. The city suffers from persistent congestion and escalating vehicle emissions. The traffic situation is expected to worsen as the city continues to expand. While the municipal government’s proposed a congestion charge scheme in The Congestion Question (TCQ) report with various scenarios, these plans are based on a strategic transport model in a macroscopic scale, that overlooks the spatial and temporal variations for mobility assessments. Microscopic models, such as the Project Monty by the Ministry of Transport, are challenging for policymakers to adopt due to computational demands. Monty itself is an amazing tool per se, as it can simulate the entire New Zealand from a 1:1 scale vehicle simulation. However, as the model is big and intertwined in many aspects, it is difficult to be shared with research groups or developers to work on a neighbourhood or city scale.\nIn our TIF project, we seek to gather a transdisciplinary group to accomplish the following goals:\n\nDevelop a meso-scale (at 10x20km scale), open-source, agent-based traffic simulation for Greater Auckland: This model will integrate spatiotemporal mobility to assess congestion-charging scenarios more accurately than macroscopic models\nEstablish a network of a working group: Focus on congestion, net zero, air quality, and public health, including Māori co-PIs in the project development phase.\n\nThe project started on 1 January 2025 and will end in September 2026. We will use the NZ$23,000 for workshops (huis), roundtables and hiring RAs for geospatial analysis and literature reviews focusing on global cities that have implemented Congestion Pricing or Low Emission Zones.\nWhile these analyses are ongoing, the main work in 2026 will be developing the ABM simulation using MATSim and seeking initial feedback from the council and academics."
+  },
+  {
+    "objectID": "opportunities/index.html",
+    "href": "opportunities/index.html",
+    "title": "Opportunities",
+    "section": "",
+    "text": "Opportunities\nWe don’t have an RA position at the moment. But we will post something here if we have a new opportunity around the new semester!"
+  },
+  {
+    "objectID": "index.html#kia-ora-welcome-to-the-in-silico-cities-lab",
+    "href": "index.html#kia-ora-welcome-to-the-in-silico-cities-lab",
+    "title": "In Silico Cities Lab",
+    "section": "Kia ora, welcome to the In Silico Cities Lab",
+    "text": "Kia ora, welcome to the In Silico Cities Lab\nWe are a research group in the School of Environment at Waipapa Taumata Rau, University of Auckland.\nWhy “in silico”? Scientists test ideas in vivo (in living things) or in vitro (in the lab). We test ours in silico: inside the computer. We build virtual cities filled with virtual people, who commute, get stuck in traffic, breathe the air and change their plans. This lets us try out policies such as a congestion charge or a Low Emission Zone safely and cheaply before they reach real streets and real lives.\nOur work brings together GIScience, transport, air quality and health. More recently we have used LLM-powered agents, virtual residents who can explain why they make the choices they do."
+  },
+  {
+    "objectID": "index.html#current-projects",
+    "href": "index.html#current-projects",
+    "title": "In Silico Cities Lab",
+    "section": "Current projects",
+    "text": "Current projects\n\nCongestion pricing in Auckland: simulating how commuters respond to a city-centre charge (CUPUM 2027)\nLow Emission Zones: traffic and emissions modelling for Glasgow city centre\nSimulating Equitable Mobility: a Zurich and Auckland partnership on transport policy and health\n\nSee all our work on the Research page."
+  },
+  {
+    "objectID": "index.html#pi",
+    "href": "index.html#pi",
+    "title": "In Silico Cities Lab",
+    "section": "PI",
+    "text": "PI\nDr Hyesop Shin, Lecturer (i.e. Assistant Professor) in GIScience, School of Environment, University of Auckland.\nA quantitative geographer (proud!) with interests in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM) and open source research. More about Hyesop."
+  },
+  {
+    "objectID": "index.html#current-students",
+    "href": "index.html#current-students",
+    "title": "In Silico Cities Lab",
+    "section": "Current Students",
+    "text": "Current Students\n\nJeff He (incoming Honours in the School of Environment)\nHaiyu Dongfang (PhD Student in the School of Nursing)\nJeffrey Ma (School of Nursing)\nManxiu Qiu (PhD Student in the School of Urban Planning)"
+  },
+  {
+    "objectID": "index.html#past-students",
+    "href": "index.html#past-students",
+    "title": "In Silico Cities Lab",
+    "section": "Past Students",
+    "text": "Past Students\n\nHinami Nishi (Honours in Geography)\nStephen Chen (Summer Intern)\nHayden Burns (Summer Intern)\nEthan Wang (Summer Intern)\nSalustiano Rodriguez Ferrere (Summer Intern)"
+  },
+  {
+    "objectID": "index.html#publications",
+    "href": "index.html#publications",
+    "title": "In Silico Cities Lab",
+    "section": "Publications",
+    "text": "Publications\nPlease take a look at the university webpage and Google Scholar for the most up-to-date outcomes.\n\n\n LinkedIn  GitHub  University Page"
+  },
+  {
+    "objectID": "blog/contents/congestion.html",
+    "href": "blog/contents/congestion.html",
+    "title": "News on Congestion",
+    "section": "",
+    "text": "Been busy being on the media lately on Congestion!\nResearch highlighting the importance of having adequate public transport alternatives in place before implementing congestion charges, which has resonated with media interest in Auckland’s transport challenges.\nUniversity news page: https://www.auckland.ac.nz/en/news/2026/01/28/hyesop-shin-traffic-congestion-charges-auckland-computer-modelling.html Radio interview: RNZ Morning Report – https://www.rnz.co.nz/national/programmes/morningreport/audio/2019020832/researcher-says-congestion-charge-plan-could-backfire\nNews articles:\n\nOne News – Auckland congestion charge useful – if alternatives exist, expert says\nThe Post – Congestion charges could help Auckland — but only if alternatives exist\nRNZ – Congestion charges could help Auckland – but only if alternatives exist"
+  },
+  {
+    "objectID": "about/index.html",
+    "href": "about/index.html",
+    "title": "About me",
+    "section": "",
+    "text": "About me\nI’m a Lecturer in GIScience at the School of Environment, University of Auckland (Māori name: Waipapa Taumata Rau).\nI am a quantitative geographer (proud!) with interests in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM) and open source research.\nWhile I mostly teach broader GIScience methods and their applications, which are ‘top-down’ (i.e. get the data, explore the data and find a suitable spatial model), I most enjoy doing research in ABM, where you have to think ‘bottom-up’, e.g. how do you get people to stop at the traffic light and move when they see the green man? It really fascinates my understanding of human cognition. I am not an ML/DL geek or a hardcore compsci dude, but I consider myself a good enough coder to answer my research questions.\nI have done research on traffic, exposure to air pollution, participatory mapping using OpenStreetMap, and even comparing routing engines to determine the similarity of children’s walking behaviour. I have jumped between disciplines, starting in the Department of Geography, then moving to the Earth Sciences, then to Public Health, and here in Auckland I am based in the School of Environment. I also live far from home and am currently living in New Zealand (GMT + 13). Life as an expat is never easy, but I find it a privilege to learn about different lifestyles and environments, and how surprisingly people adapt to them.\nI also like to chat about very local things (e.g. why on earth does Mt. Wellington have a rugby pitch near its summit?), but not as much about very global things.\nLast but not least, my name Hyesop is hard to pronounce. But you can do your best to say H e (just the “H” sound and the “e” as /e/), then “sop”. I keep “JD” as my Starbucks name."
+  },
+  {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "My blog",
+    "section": "",
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nNews on Congestion\n\n\n\ncongestion\n\ngeospatial\n\nHyesop\n\n\n\n\n\n\n\n\n\n03 02 26\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "news/index.html",
@@ -70,60 +175,11 @@
     "text": "Oct 16th: Accepted an offer to become a lecturer in GIScience at the School of Environment, University of Auckland\nSep 12th-15th: Presented at the Disruptive Movement Analysis (DMA) workshop at the GIScience conference (Leeds UK). The talk was entitled Assessing the Accuracy of Pathfinding Algorithms for Scottish Children’s Home-to-School Commutes: A Comparison with GPS Trajectories\nSep 4th-8th: Presented at the Social Simulation Conference 2023 (Glasgow, UK) Glasgow Low Emission Zone: Simulating the Change in Traffic Flow and the Following Health Outcome"
   },
   {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "My blog",
+    "objectID": "research/CUPUM2027/index.html",
+    "href": "research/CUPUM2027/index.html",
+    "title": "Cordon-Lite: LLM Agents in Traffic ABM",
     "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nNews on Congestion\n\n\n\ncongestion\n\ngeospatial\n\nHyesop\n\n\n\n\n\n\n\n\n\n03 02 26\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "about/index.html",
-    "href": "about/index.html",
-    "title": "About me",
-    "section": "",
-    "text": "About me\nI’m a Lecturer in GIScience at the School of Environment, University of Auckland (Māori name: Waipapa Taumata Rau).\nI am a quantitative geographer (proud!) with interests in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM) and open source research.\nWhile I mostly teach broader GIScience methods and their applications, which are ‘top-down’ (i.e. get the data, explore the data and find a suitable spatial model), I most enjoy doing research in ABM, where you have to think ‘bottom-up’, e.g. how do you get people to stop at the traffic light and move when they see the green man? It really fascinates my understanding of human cognition. I am not an ML/DL geek or a hardcore compsci dude, but I consider myself a good enough coder to answer my research questions.\nI have done research on traffic, exposure to air pollution, participatory mapping using OpenStreetMap, and even comparing routing engines to determine the similarity of children’s walking behaviour. I have jumped between disciplines, starting in the Department of Geography, then moving to the Earth Sciences, then to Public Health, and here in Auckland I am based in the School of Environment. I also live far from home and am currently living in New Zealand (GMT + 13). Life as an expat is never easy, but I find it a privilege to learn about different lifestyles and environments, and how surprisingly people adapt to them.\nI also like to chat about very local things (e.g. why on earth does Mt. Wellington have a rugby pitch near its summit?), but not as much about very global things.\nLast but not least, my name Hyesop is hard to pronounce. But you can do your best to say H e (just the “H” sound and the “e” as /e/), then “sop”. I keep “JD” as my Starbucks name."
-  },
-  {
-    "objectID": "blog/contents/congestion.html",
-    "href": "blog/contents/congestion.html",
-    "title": "News on Congestion",
-    "section": "",
-    "text": "Been busy being on the media lately on Congestion!\nResearch highlighting the importance of having adequate public transport alternatives in place before implementing congestion charges, which has resonated with media interest in Auckland’s transport challenges.\nUniversity news page: https://www.auckland.ac.nz/en/news/2026/01/28/hyesop-shin-traffic-congestion-charges-auckland-computer-modelling.html Radio interview: RNZ Morning Report – https://www.rnz.co.nz/national/programmes/morningreport/audio/2019020832/researcher-says-congestion-charge-plan-could-backfire\nNews articles:\n\nOne News – Auckland congestion charge useful – if alternatives exist, expert says\nThe Post – Congestion charges could help Auckland — but only if alternatives exist\nRNZ – Congestion charges could help Auckland – but only if alternatives exist"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "The MOBI (Mobility, Behaviour and Interaction) Lab",
-    "section": "",
-    "text": "Lecturer (i.e. Assitant Professor) in GIScience School of Environment University of Auckland Auckland New Zealand"
-  },
-  {
-    "objectID": "index.html#hyesop-shin",
-    "href": "index.html#hyesop-shin",
-    "title": "The MOBI (Mobility, Behaviour and Interaction) Lab",
-    "section": "",
-    "text": "Lecturer (i.e. Assitant Professor) in GIScience School of Environment University of Auckland Auckland New Zealand"
-  },
-  {
-    "objectID": "index.html#kia-ora",
-    "href": "index.html#kia-ora",
-    "title": "The MOBI (Mobility, Behaviour and Interaction) Lab",
-    "section": "Kia ora!",
-    "text": "Kia ora!\nKia ora! (Hello and good health)\nI’m a Lecturer in GIScience at the School of Environment, University of Auckland (Māori name: Waipapa Taumata Rau).\nI am a quantitative geographer (proud!) with interests in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM) and open source research. For details, please visit here."
-  },
-  {
-    "objectID": "index.html#publications",
-    "href": "index.html#publications",
-    "title": "The MOBI (Mobility, Behaviour and Interaction) Lab",
-    "section": "Publications",
-    "text": "Publications\nPlease take a look at my university webpage and Google Scholar for the most up-to-date outcome."
-  },
-  {
-    "objectID": "opportunities/index.html",
-    "href": "opportunities/index.html",
-    "title": "Opportunities",
-    "section": "",
-    "text": "Opportunities\nWe don’t have an RA position at the moment. But we will post something here if we have a new opportunity around the new semester!"
+    "text": "Study area: Auckland city-centre cordon and its 23 gates\n\n\nThis project, prepared with Milad Malekzadeh as a book chapter for CUPUM 2027 (Sydney), asks where a large language model (LLM) should sit in a traffic agent-based model. In Cordon-Lite, commuters usually follow a standing plan out of habit. A “cognitive clock” wakes a decider only when something meaningful happens, such as a new time-of-use charge or a public transport disruption. The decider is either a rule-based random-utility choice over a generalised cost or an LLM, and every decision is logged with its reason.\nThe model covers the Auckland city-centre cordon in the morning peak. It simulates 950 commuters whose origins come from the 2023 Census travel-to-work data, over 30 repeated weekdays on congested roads with motorway flow breakdown and queues at the cordon gates. Each morning a commuter chooses to drive (at a departure time they pick), take public transport or work from home. We compare the rule-based and LLM deciders on the aggregate response at the cordon, who adapts, how interpretable the decisions are and how many decider calls are needed. The cognitive clock cut the number of decider calls by almost five times compared with asking the decider every day.\nInteractive website (AKL Cordon): explore the model, replay simulated mornings on a map and run the simulation in your browser."
   },
   {
     "objectID": "research/FMD/index.html",
@@ -144,7 +200,7 @@
     "href": "research/index.html",
     "title": "Research Portfolio",
     "section": "",
-    "text": "Research Portfolio\n\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\nAuckland’s Congestion Pricing\n\n\n\nAgent-based Modelling\n\nHealth\n\nPython\n\nMATSim\n\nEquity\n\n\n\n\n\n\n\nHyesop Shin\n\n\n25 Nov 2025\n\n\n\n\n\n\n\n\n\n\n\nGlasgow Low Emission Zone\n\n\n\nAgent-based Modelling\n\nLow Emission Zone\n\n\n\n\n\n\n\nHyesop Shin\n\n\n31 Jan 2025\n\n\n\n\n\n\n\n\n\n\n\nTRAPSim\n\n\n\nR\n\nNetLogo\n\nAir Pollution\n\n\n\n\n\n\n\nHyesop Shin\n\n\n01 Dec 2021\n\n\n\n\n\n\n\n\n\n\n\nSeoulHealthSim\n\n\n\nR\n\nNetLogo\n\n\n\n\n\n\n\nHyesop Shin\n\n\n21 Oct 2020\n\n\n\n\n\n\n\n\n\n\n\nFMDSim\n\n\n\nR\n\nABM\n\n\n\n\n\n\n\nHyesop\n\n\n03 Jul 2019\n\n\n\n\n\n\nNo matching items"
+    "text": "Research Portfolio\n\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nCordon-Lite: LLM Agents in Traffic ABM\n\n\n\nAgent-based Modelling\n\nLLM\n\nCongestion Pricing\n\n\n\n\n\n\n\nHyesop Shin\n\n\n31 Oct 2026\n\n\n\n\n\n\n\n\n\n\n\nAuckland’s Congestion Pricing\n\n\n\nAgent-based Modelling\n\nHealth\n\nPython\n\nMATSim\n\nEquity\n\n\n\n\n\n\n\nHyesop Shin\n\n\n25 Nov 2025\n\n\n\n\n\n\n\n\n\n\n\nGlasgow Low Emission Zone\n\n\n\nAgent-based Modelling\n\nLow Emission Zone\n\n\n\n\n\n\n\nHyesop Shin\n\n\n31 Jan 2025\n\n\n\n\n\n\n\n\n\n\n\nTRAPSim\n\n\n\nR\n\nNetLogo\n\nAir Pollution\n\n\n\n\n\n\n\nHyesop Shin\n\n\n01 Dec 2021\n\n\n\n\n\n\n\n\n\n\n\nSeoulHealthSim\n\n\n\nR\n\nNetLogo\n\n\n\n\n\n\n\nHyesop Shin\n\n\n21 Oct 2020\n\n\n\n\n\n\n\n\n\n\n\nFMDSim\n\n\n\nR\n\nABM\n\n\n\n\n\n\n\nHyesop\n\n\n03 Jul 2019\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "talks/index.html",

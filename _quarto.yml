@@ -6,7 +6,8 @@ project:
     - "*.Rmd"
 
 website:
-  title: "The MOBI (Mobility, Behaviour and Interaction) Lab"
+  title: "In Silico Cities Lab"
+  favicon: logo-mark.svg
   site-url: "https://dataandcrowd.rbind.io"
   navbar:
     background: "#536878"

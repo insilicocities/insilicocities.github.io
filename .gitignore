@@ -2,9 +2,10 @@
 .Rhistory
 .RData
 .Ruserdata
+
+# macOS Finder files, in every folder
 **/.DS_Store
 
 /.quarto/
-.DS_Store
 
 **/*.quarto_ipynb
