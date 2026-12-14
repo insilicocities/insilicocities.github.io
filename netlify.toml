@@ -14,9 +14,6 @@
   from = "/researchgate"
   to = "https://www.researchgate.net/profile/Hyesop-Shin"
 
-[[redirects]]
-  from = "/twitter"
-  to = "https://www.twitter.com/hyesop"
 
 
 

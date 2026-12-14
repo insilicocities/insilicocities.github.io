@@ -4,14 +4,21 @@ project:
     - "*.qmd"
     - "*.md"
     - "*.Rmd"
+  resources:
+    - "orcid/index.html"
+    - "github/index.html"
+    - "linkedin/index.html"
+    - "researchgate/index.html"
 
 website:
   title: "In Silico Cities Lab"
   favicon: logo-mark.svg
-  site-url: "https://dataandcrowd.rbind.io"
+  site-url: "https://insilicocities.github.io"
   navbar:
     background: "#536878"
     left:
+      - href: about/index.qmd
+        text: People
       - href: news/index.qmd
         text: News
       - href: opportunities/index.qmd
@@ -24,8 +31,6 @@ website:
       #  text: Teaching
       - href: blog/index.qmd
         text: Blog
-      - href: about/index.qmd
-        text: About
   page-footer:
     left: "Copyright 2027, Hyesop Shin"
     right:

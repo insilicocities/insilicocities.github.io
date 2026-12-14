@@ -2,9 +2,9 @@
 toc: false
 ---
 
-![](lab-logo.svg){width=140px fig-alt="In Silico Cities Lab logo"}
+![](lab-logo.svg){width=220px fig-alt="In Silico Cities Lab logo"}
 
-![Photo credit: Haiyu](commuters.jpg){fig-alt="Commuters riding the escalators up to Queen Street in an Auckland city-centre train station"}
+![Photo credit: Haiyu](commuters.jpg){width=60% fig-alt="Commuters riding the escalators up to Queen Street in an Auckland city-centre train station"}
 
 ## Kia ora, welcome to the In Silico Cities Lab
 
@@ -27,21 +27,6 @@ See all our work on the [Research](research/index.qmd) page.
 **Dr Hyesop Shin**, Lecturer (i.e. Assistant Professor) in GIScience, School of Environment, University of Auckland.
 
 A quantitative geographer (proud!) with interests in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM) and open source research. More [about Hyesop](about/index.qmd).
-
-## Current Students
-
-- Jeff He (incoming Honours in the School of Environment)
-- Haiyu Dongfang (PhD Student in the School of Nursing)
-- Jeffrey Ma (School of Nursing)
-- Manxiu Qiu (PhD Student in the School of Urban Planning)
-
-## Past Students
-
-- Hinami Nishi (Honours in Geography)
-- Stephen Chen (Summer Intern)
-- Hayden Burns (Summer Intern)
-- Ethan Wang (Summer Intern)
-- Salustiano Rodriguez Ferrere (Summer Intern)
 
 ## Publications
 

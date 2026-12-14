@@ -1,5 +1,7 @@
 # About me
 
+![](../hyesop.png){width=220px fig-alt="Photo of Hyesop Shin"}
+
 I’m a Lecturer in GIScience at the School of Environment, University of Auckland (Māori name: Waipapa Taumata Rau).
 
 I am a quantitative geographer (proud!) with interests in environmental hazards, urban air quality, GIScience, agent-based modelling (ABM) and open source research. 
@@ -14,3 +16,18 @@ I also live far from home and am currently living in New Zealand (GMT + 13). Lif
 I also like to chat about very local things (e.g. why on earth does Mt. Wellington have a rugby pitch near its summit?), but not as much about very global things. 
 
 Last but not least, my name Hyesop is hard to pronounce. But you can do your best to say H e (just the "H" sound and the "e" as /e/), then "sop". I keep "JD" as my Starbucks name.
+
+## Current Students
+
+- Jeff He (incoming Honours in the School of Environment)
+- Haiyu Dongfang (PhD Student in the School of Nursing)
+- Jeffrey Ma (School of Nursing)
+- Manxiu Qiu (PhD Student in the School of Urban Planning)
+
+## Past Students
+
+- Hinami Nishi (Honours in Geography)
+- Stephen Chen (Summer Intern)
+- Hayden Burns (Summer Intern)
+- Ethan Wang (Summer Intern)
+- Salustiano Rodriguez Ferrere (Summer Intern)
