@@ -1,1 +1,1 @@
-Sitemap: https://dataandcrowd.rbind.io/sitemap.xml
+Sitemap: https://insilicocities.github.io/sitemap.xml
